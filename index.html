@@ -1,83 +1,105 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
+    <!-- 
+    ======================================================================
+    TUTORIAL: PENGATURAN UMUM & SEO (Search Engine Optimization)
+    ======================================================================
+    Di bagian ini Anda bisa mengubah judul website dan deskripsi yang 
+    akan muncul di pencarian Google.
+    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- SEO Meta Tags -->
-    <title>Dr. Erni Ummi Hasanah, S.E., M.Si. | Pakar Ekonomi & UMKM</title>
-    <meta name="description" content="Profil akademik Dr. Erni Ummi Hasanah, S.E., M.Si., Wakil Dekan I FEB Universitas Janabadra. Tenaga Ahli Ekonomi Pembangunan dan Pemberdayaan UMKM Berbasis Digital.">
-    <meta name="keywords" content="Dr. Erni Ummi Hasanah, Dosen Universitas Janabadra, Pakar Ekonomi Pembangunan, Pemberdayaan UMKM, Transformasi Digital UMKM, Wakil Dekan FEB UJB, Dosen Ekonomi Jogja, dosen ekonomi pembangunan terbaik, ahli UMKM Indonesia, digitalisasi UMKM, pengembangan desa wisata, kuliah ekonomi di Jogja">
+    <title>Dr. Erni Ummi Hasanah, S.E., M.Si. | Dosen & Peneliti Ekonomi Pembangunan</title>
+    <!-- Ubah meta description di bawah ini untuk merangkum isi website -->
+    <meta name="description" content="Profil resmi Dr. Erni Ummi Hasanah, S.E., M.Si., Lektor Kepala & Dosen Ekonomi Pembangunan Universitas Janabadra. Pakar riset kebijakan, UMKM, dan perencanaan wilayah.">
+    <!-- Tambahkan kata kunci (keywords) yang relevan -->
+    <meta name="keywords" content="profil dosen, dosen ekonomi pembangunan, Universitas Janabadra, Dr. Erni Ummi Hasanah, dosen ekonomi Yogyakarta, publikasi dosen, peneliti ekonomi pembangunan, Lektor Kepala, tenaga ahli ekonomi">
     <meta name="author" content="Dr. Erni Ummi Hasanah">
     <meta name="robots" content="index, follow">
     
-    <!-- Open Graph for Social Media -->
-    <meta property="og:title" content="Dr. Erni Ummi Hasanah | Pakar Ekonomi & UMKM">
-    <meta property="og:description" content="Akademisi, Peneliti, dan Praktisi Ekonomi Pembangunan dari Universitas Janabadra Yogyakarta.">
+    <!-- Open Graph untuk sosial media (Muncul saat link di-share ke WA/FB/IG) -->
+    <meta property="og:title" content="Dr. Erni Ummi Hasanah - Pakar Ekonomi Pembangunan">
+    <meta property="og:description" content="Akademisi, Peneliti, dan Praktisi Ekonomi Pembangunan Universitas Janabadra. Berpengalaman dalam pemberdayaan UMKM, riset kebijakan, dan perencanaan wilayah sejak 2005.">
     <meta property="og:type" content="profile">
     <meta property="og:url" content="https://janabadra.ac.id">
+    <meta property="og:image" content="foto-profil.jpg"> <!-- Memastikan foto profil muncul saat di-share -->
+    
+    <!-- Twitter Card data -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dr. Erni Ummi Hasanah - Pakar Ekonomi Pembangunan">
+    <meta name="twitter:description" content="Akademisi, Peneliti, dan Praktisi Ekonomi Pembangunan Universitas Janabadra. Berpengalaman dalam pemberdayaan UMKM, riset kebijakan, dan perencanaan wilayah.">
+    <meta name="twitter:image" content="foto-profil.jpg">
 
-    <!-- Structured Data (JSON-LD) for SEO Boost -->
+    <!-- 
+    ======================================================================
+    TUTORIAL: STRUCTURED DATA (Mempermudah Google mengenali profil ini)
+    ======================================================================
+    -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Dr. Erni Ummi Hasanah, S.E., M.Si.",
-      "jobTitle": "Wakil Dekan I Fakultas Ekonomi dan Bisnis",
+      "jobTitle": "Lektor Kepala (Assistant Professor) / Dosen Ekonomi Pembangunan",
       "worksFor": {
         "@type": "CollegeOrUniversity",
         "name": "Universitas Janabadra"
       },
-      "url": "https://janabadra.ac.id",
-      "sameAs": [
-        "https://id.linkedin.com/in/erni-ummi-hasanah-a2365695",
-        "https://www.instagram.com/erniummihasanah/",
-        "https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id",
-        "https://sinta.kemdiktisaintek.go.id/authors/profile/6023635"
-      ],
-      "description": "Tenaga Ahli Ekonomi Pembangunan dan Pemberdayaan UMKM Berbasis Digital dari Yogyakarta, Indonesia."
+      "email": "erni_uh@janabadra.ac.id",
+      "description": "Berpengalaman dalam ekonomi pembangunan, perencanaan wilayah, transportasi, pemberdayaan masyarakat, dan riset kebijakan."
     }
     </script>
 
-    <!-- Tailwind CSS -->
+    <!-- Tailwind CSS (Framework desain) -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter (Clean Corporate Sans) -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- FontAwesome -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- FontAwesome (Untuk icon) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
+    <!-- 
+    ======================================================================
+    TUTORIAL: PENGATURAN TEMA WARNA (TAILWIND CONFIG)
+    ======================================================================
+    Jika ingin mengganti warna utama website, ubah kode HEX (misal: #112A46) di bawah ini.
+    -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
                         sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
                     },
                     colors: {
-                        urban: {
-                            dark: '#0a192f',      /* Deep Navy Blue (Biru Gelap) */
-                            darker: '#060f1e',    /* Darker Navy */
-                            blue: '#1e40af',      /* Blue 800 */
-                            blueLight: '#3b82f6', /* Blue 500 */
-                            silver: '#e2e8f0',    /* Slate 200 */
-                            white: '#ffffff',
-                            gray: '#64748b',      /* Slate 500 */
-                            light: '#f8fafc'      /* Slate 50 */
+                        ocean: {
+                            darkest: '#112A46',   /* Biru Malam */
+                            dark: '#1A4A76',      /* Biru Sapphire */
+                            main: '#4A90E2',      /* Biru Salju Utama */
+                            light: '#A3D5FF',     /* Biru Es */
+                            cyan: '#E2F1FF',      /* Putih Frost */
+                            teal: '#2980B9',      /* Biru Tenang */
+                            sand: '#E5C07B',      /* Emas Mewah */
+                            coral: '#D4AF37',     /* Emas Klasik */
+                            surf: '#F8FAFC',      /* Putih Salju */
+                            textMain: '#2C3E50',  
+                            textMuted: '#7F8C8D'  
                         }
                     },
                     animation: {
                         'fade-in-up': 'fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards',
-                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'marquee': 'marquee 30s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
                     },
                     keyframes: {
                         fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(40px)' },
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
                             '100%': { opacity: '1', transform: 'translateY(0)' },
                         },
-                        marquee: {
-                            '0%': { transform: 'translateX(100vw)' },
-                            '100%': { transform: 'translateX(-100%)' },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
                         }
                     }
                 }
@@ -86,951 +108,1004 @@
     </script>
 
     <style>
-        body {
-            background-color: #f8fafc;
-            color: #0f172a;
-            overflow-x: hidden;
-        }
-
-        /* Glassmorphism Styles */
-        .glass-card {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.5);
-            box-shadow: 0 10px 40px -10px rgba(15, 23, 42, 0.1);
-            transition: all 0.3s ease;
-        }
+        body { background-color: #F8FAFC; color: #2C3E50; overflow-x: hidden; }
         
-        .glass-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 40px -10px rgba(30, 58, 138, 0.15);
-            border-color: rgba(59, 130, 246, 0.3);
+        /* Background Hero & Goresan Salju */
+        .hero-pattern {
+            background-color: #112A46;
+            background-image: radial-gradient(circle at 20% 30%, rgba(163, 213, 255, 0.15) 0%, transparent 50%), 
+                              radial-gradient(circle at 80% 80%, rgba(229, 192, 123, 0.15) 0%, transparent 50%),
+                              radial-gradient(circle at 50% 50%, rgba(74, 144, 226, 0.2) 0%, transparent 70%);
         }
-
-        .dark-glass {
-            background: rgba(10, 25, 47, 0.85); /* Deep Blue tint */
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-        }
-        
-        /* Premium Emerald Glass for Expert Section */
-        .emerald-glass {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(16, 185, 129, 0.2); /* Emerald 500 border */
-            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.3);
-            transition: all 0.4s ease;
-        }
-        .emerald-glass:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px -10px rgba(16, 185, 129, 0.2);
-            border-color: rgba(251, 191, 36, 0.5); /* Amber/Gold 400 border on hover */
-        }
-
-        /* Background Images */
-        .academic-bg {
-            background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=2000&auto=format&fit=crop');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            position: relative;
-        }
-
-        .economy-bg {
-            background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=2000&auto=format&fit=crop');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            position: relative;
-        }
-
-        .library-bg {
-            background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2000&auto=format&fit=crop');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-            position: relative;
-        }
-        
-        .profile-overlay {
-            position: absolute;
-            inset: 0;
-            background: linear-gradient(to bottom, rgba(10, 25, 47, 0.88), rgba(30, 58, 138, 0.8));
-            backdrop-filter: blur(4px);
-        }
-
-        /* Buttons */
-        .btn-corporate {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px 32px;
-            background-color: #1e3a8a;
-            color: #ffffff;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            border-radius: 4px;
-            transition: all 0.3s ease;
-            border: 1px solid #1e3a8a;
-        }
-
-        .btn-corporate:hover {
-            background-color: #3b82f6;
-            border-color: #3b82f6;
-            box-shadow: 0 10px 20px -10px rgba(59, 130, 246, 0.5);
-            transform: translateY(-2px);
-        }
-
-        .btn-outline {
-            background-color: transparent;
-            color: #ffffff;
-            border: 1px solid #ffffff;
-        }
-
-        .btn-outline:hover {
-            background-color: #ffffff;
-            color: #1e3a8a;
-        }
-
-        /* Scroll Reveal */
-        .reveal {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Form Inputs */
-        .corp-input {
-            width: 100%;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            color: #ffffff;
-            padding: 12px 16px;
-            border-radius: 4px;
-            font-size: 0.95rem;
-            transition: all 0.3s ease;
-        }
-        .corp-input:focus {
-            outline: none;
-            border-color: #3b82f6;
-            background: rgba(255, 255, 255, 0.1);
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
-        }
-        .corp-input::placeholder {
-            color: rgba(255, 255, 255, 0.4);
-        }
-        
-        /* Grid background for light sections */
-        .grid-bg {
-            background-image: 
-                linear-gradient(rgba(100, 116, 139, 0.05) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(100, 116, 139, 0.05) 1px, transparent 1px);
+        .section-pattern {
+            background-image: linear-gradient(rgba(74, 144, 226, 0.04) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(74, 144, 226, 0.04) 1px, transparent 1px);
             background-size: 40px 40px;
         }
 
-        /* Custom SVG Animations */
-        @keyframes floatAnim {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
+        .accent-line { width: 80px; height: 3px; background: linear-gradient(90deg, #A3D5FF, #E5C07B); margin-bottom: 1.5rem; border-radius: 4px; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        .ocean-card { background: white; border: 1px solid #E2F1FF; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+        .ocean-card:hover { box-shadow: 0 20px 40px -10px rgba(74, 144, 226, 0.15); transform: translateY(-5px); border-color: rgba(229, 192, 123, 0.4); }
+
+        .btn-gradient { background: linear-gradient(135deg, #1A4A76, #4A90E2); color: white; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(26, 74, 118, 0.2); }
+        .btn-gradient:hover { background: linear-gradient(135deg, #4A90E2, #A3D5FF); color: #112A46; box-shadow: 0 10px 25px -5px rgba(163, 213, 255, 0.6); transform: translateY(-2px); }
+
+        .filter-btn.active { background-color: #1A4A76; color: #ffffff; border-color: #1A4A76; box-shadow: 0 4px 10px rgba(26, 74, 118, 0.3); }
+
+        .timeline-dot { width: 16px; height: 16px; background-color: #E5C07B; border-radius: 50%; position: absolute; left: -8px; top: 6px; border: 3px solid white; box-shadow: 0 0 0 2px rgba(229, 192, 123, 0.4); }
+        .timeline-dot-dark { border-color: #112A46; }
+
+        .snow-particle { position: absolute; border-radius: 50%; pointer-events: none; animation: fall linear infinite; z-index: 1; }
+        @keyframes fall {
+            0% { transform: translateY(-20px) translateX(0px); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(100vh) translateX(30px); opacity: 0; }
         }
-        .anim-float { animation: floatAnim 4s ease-in-out infinite; }
-        .anim-float-delayed { animation: floatAnim 4s ease-in-out 2s infinite; }
-        
-        @keyframes drawPath {
-            0% { stroke-dashoffset: 1000; }
-            100% { stroke-dashoffset: 0; }
-        }
-        .anim-draw {
-            stroke-dasharray: 1000;
-            animation: drawPath 4s alternate infinite ease-in-out;
-        }
+        @keyframes sweep { 0% { stroke-dashoffset: 2000; } 100% { stroke-dashoffset: 0; } }
+        .goresan-salju { stroke-dasharray: 2000; animation: sweep 8s ease-in-out infinite alternate; }
+
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #F8FAFC; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #A3D5FF; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #4A90E2; }
     </style>
 </head>
-<body class="antialiased selection:bg-urban-blueLight selection:text-white">
+<body id="home" class="antialiased selection:bg-ocean-sand selection:text-ocean-darkest">
 
-    <!-- RUNNING TEXT / TICKER -->
-    <div class="fixed top-0 left-0 w-full h-8 bg-urban-blue/95 backdrop-blur-md text-white z-[60] flex items-center overflow-hidden border-b border-white/20 shadow-md">
-        <div class="animate-marquee whitespace-nowrap text-[11px] md:text-xs font-semibold tracking-wider flex items-center gap-6">
-            <span>✨ Selamat Datang di Profil Akademik Dr. Erni Ummi Hasanah, S.E., M.Si.</span>
-            <span class="text-cyan-300">•</span>
-            <span>Tenaga Ahli Ekonomi Pembangunan & UMKM Berbasis Implementasi Digital</span>
-            <span class="text-cyan-300">•</span>
-            <span>Wakil Dekan I FEB Universitas Janabadra</span>
-            <span class="text-cyan-300">•</span>
-            <span>Hybrid Expert: Akademisi, Peneliti, dan Praktisi ✨</span>
-        </div>
-    </div>
+    <!-- WADAH PARTIKEL SALJU (Dijalankan via Javascript) -->
+    <div id="snow-container" class="fixed inset-0 pointer-events-none overflow-hidden z-[1]"></div>
 
-    <!-- Navigation -->
-    <nav class="fixed top-8 w-full z-50 transition-all duration-500 py-5 border-b border-transparent" id="navbar">
-        <div class="max-w-7xl mx-auto px-6 md:px-8 flex justify-between items-center">
-            <a href="#" class="text-2xl font-black tracking-tight text-white flex items-center gap-2" aria-label="Beranda">
-                <div class="w-8 h-8 bg-urban-blueLight rounded flex items-center justify-center text-white text-sm" aria-hidden="true">E</div>
-                ERNI<span class="text-urban-blueLight">.</span>
+    <!-- 
+    ======================================================================
+    TUTORIAL: NAVIGATION BAR (MENU ATAS)
+    ======================================================================
+    Edit menu-menu di bawah ini jika Anda ingin mengganti nama tautan
+    atau menambah menu baru.
+    -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300 py-4 bg-ocean-darkest/90 backdrop-blur-md shadow-md border-b border-white/5" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center gap-4 relative z-[60]">
+            
+            <!-- Logo Singkatan Nama (EUH) -->
+            <a href="#home" class="font-serif text-base sm:text-lg md:text-xl font-bold text-white flex items-center gap-2 md:gap-3 relative z-[60]">
+                <div class="w-8 h-8 md:w-10 md:h-10 bg-gradient-to-br from-ocean-sand to-ocean-coral rounded-lg flex items-center justify-center text-ocean-darkest shadow-[0_0_15px_rgba(229,192,123,0.4)] border border-ocean-sand/50 flex-shrink-0">
+                    <span class="font-sans font-black tracking-wider text-[10px] md:text-sm">EUH</span>
+                </div>
+                <span class="truncate">Erni <span class="text-ocean-sand font-light">Ummi Hasanah</span></span>
             </a>
             
-            <div class="hidden md:flex space-x-8 font-semibold text-[11px] tracking-widest text-urban-silver uppercase items-center">
-                <a href="#about" class="hover:text-white transition-colors relative group" title="Profil Dr. Erni Ummi Hasanah">
-                    Profil
-                    <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-urban-blueLight transition-all duration-300 group-hover:w-full"></span>
-                </a>
-                <a href="#tenaga-ahli" class="hover:text-amber-400 transition-colors relative group text-amber-300 font-bold" title="Tenaga Ahli & Konsultan">
-                    Tenaga Ahli
-                    <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
-                </a>
-                <a href="#services" class="hover:text-white transition-colors relative group" title="Keahlian Ekonomi Pembangunan">
-                    Keahlian
-                    <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-urban-blueLight transition-all duration-300 group-hover:w-full"></span>
-                </a>
-                <a href="#portfolio" class="hover:text-white transition-colors relative group" title="Rekam Jejak Akademik">
-                    Rekam Jejak
-                    <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-urban-blueLight transition-all duration-300 group-hover:w-full"></span>
-                </a>
-                <a href="#contact" class="hover:text-white transition-colors relative group" title="Hubungi Dr. Erni">
-                    Kontak
-                    <span class="absolute -bottom-2 left-0 w-0 h-[2px] bg-urban-blueLight transition-all duration-300 group-hover:w-full"></span>
-                </a>
+            <!-- Tautan Menu Utama (Desktop) -->
+            <div class="hidden lg:flex space-x-8 font-sans text-xs font-semibold tracking-widest text-ocean-light uppercase items-center">
+                <a href="#profil" class="hover:text-ocean-sand transition-colors">Profil</a>
+                <a href="#keahlian" class="hover:text-ocean-sand transition-colors">Keahlian</a>
+                <a href="#pengalaman" class="hover:text-ocean-sand transition-colors">Pengalaman</a>
+                <a href="#proyek" class="hover:text-ocean-sand transition-colors">Proyek</a>
+                <a href="#karya" class="hover:text-ocean-sand transition-colors">Karya Ilmiah</a>
             </div>
 
-            <button class="md:hidden text-2xl text-white hover:text-urban-blueLight transition-colors focus:outline-none" aria-label="Buka Menu">
-                <i class="fas fa-bars"></i>
+            <!-- Tombol Email Navbar -->
+            <a href="mailto:erni_uh@janabadra.ac.id?subject=Konsultasi%20Akademik%20dan%20Riset" class="hidden md:inline-flex items-center justify-center px-6 py-2.5 bg-ocean-sand text-ocean-darkest font-bold text-xs uppercase tracking-widest rounded-full transition-all hover:bg-white hover:shadow-[0_0_20px_rgba(229,192,123,0.6)] relative z-[60]">
+                <i class="fa-solid fa-envelope mr-2"></i> Hubungi
+            </a>
+
+            <!-- Tombol Hamburger (Mobile) -->
+            <button id="hamburger-btn" class="lg:hidden w-10 h-10 flex flex-col justify-center items-center gap-1.5 relative z-[60] focus:outline-none" aria-label="Toggle Menu">
+                <span class="w-6 h-0.5 bg-ocean-sand transition-all duration-300 origin-center rounded-full"></span>
+                <span class="w-6 h-0.5 bg-ocean-sand transition-all duration-300 origin-center rounded-full"></span>
+                <span class="w-6 h-0.5 bg-ocean-sand transition-all duration-300 origin-center rounded-full"></span>
             </button>
+        </div>
+
+        <!-- Menu Farsíma (Mobile Menu Fullscreen) -->
+        <div id="mobile-menu-overlay" class="fixed inset-0 bg-ocean-darkest/95 backdrop-blur-xl z-50 opacity-0 pointer-events-none transition-all duration-500 flex flex-col justify-center items-center">
+            <div class="flex flex-col items-center text-center space-y-6 w-full px-6">
+                <!-- Ubah juga teks menu di sini jika Anda mengubah teks menu Desktop -->
+                <a href="#profil" class="mobile-link font-serif text-2xl sm:text-3xl font-bold text-white hover:text-ocean-sand translate-y-8 opacity-0 transition-all duration-500 delay-100">Profil</a>
+                <div class="w-12 h-px bg-ocean-light/30 mobile-link translate-y-8 opacity-0 transition-all duration-500 delay-150"></div>
+                <a href="#keahlian" class="mobile-link font-serif text-2xl sm:text-3xl font-bold text-white hover:text-ocean-sand translate-y-8 opacity-0 transition-all duration-500 delay-200">Keahlian Utama</a>
+                <div class="w-12 h-px bg-ocean-light/30 mobile-link translate-y-8 opacity-0 transition-all duration-500 delay-250"></div>
+                <a href="#pengalaman" class="mobile-link font-serif text-2xl sm:text-3xl font-bold text-white hover:text-ocean-sand translate-y-8 opacity-0 transition-all duration-500 delay-300">Kepemimpinan</a>
+                <div class="w-12 h-px bg-ocean-light/30 mobile-link translate-y-8 opacity-0 transition-all duration-500 delay-350"></div>
+                <a href="#proyek" class="mobile-link font-serif text-2xl sm:text-3xl font-bold text-white hover:text-ocean-sand translate-y-8 opacity-0 transition-all duration-500 delay-400">Proyek & Konsultansi</a>
+                <div class="w-12 h-px bg-ocean-light/30 mobile-link translate-y-8 opacity-0 transition-all duration-500 delay-450"></div>
+                <a href="#karya" class="mobile-link font-serif text-2xl sm:text-3xl font-bold text-white hover:text-ocean-sand translate-y-8 opacity-0 transition-all duration-500 delay-500">Karya Ilmiah</a>
+                
+                <a href="mailto:erni_uh@janabadra.ac.id?subject=Konsultasi%20Akademik%20dan%20Riset" class="mobile-link mt-8 px-8 py-3.5 bg-ocean-sand text-ocean-darkest font-bold text-xs sm:text-sm uppercase tracking-widest rounded-full translate-y-8 opacity-0 transition-all duration-500 delay-[600ms] hover:bg-white shadow-[0_0_20px_rgba(229,192,123,0.4)]">
+                    <i class="fa-solid fa-envelope mr-2"></i> Hubungi via Email
+                </a>
+            </div>
         </div>
     </nav>
 
-    <!-- MAIN CONTENT -->
-    <main>
-        <!-- HERO SECTION -->
-        <header class="relative min-h-screen flex items-center justify-center pt-24 pb-12 z-10 px-6 academic-bg">
-            <div class="profile-overlay z-0"></div>
+    <!-- 
+    ======================================================================
+    TUTORIAL: HERO SECTION (FOTO UTAMA & INTRO)
+    ======================================================================
+    -->
+    <header class="relative pt-32 pb-16 md:pt-40 md:pb-20 lg:min-h-screen flex flex-col justify-center hero-pattern overflow-hidden">
+        <!-- SVG Goresan Latar Belakang -->
+        <svg class="absolute right-0 top-0 w-full h-full opacity-20 pointer-events-none z-0" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path class="goresan-salju text-ocean-sand" d="M-20,120 C20,80 50,-20 120,-20" fill="none" stroke="currentColor" stroke-width="0.2" stroke-linecap="round"/>
+            <path class="goresan-salju text-ocean-light" d="M-20,100 C40,90 80,30 120,30" fill="none" stroke="currentColor" stroke-width="0.5" stroke-linecap="round" style="animation-delay: 2s;"/>
+            <path class="goresan-salju text-white" d="M0,120 C60,110 90,60 120,80" fill="none" stroke="currentColor" stroke-width="0.3" stroke-linecap="round" style="animation-delay: 4s;"/>
+        </svg>
 
-            <div class="max-w-7xl mx-auto w-full flex flex-col md:flex-row items-center justify-between gap-12 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full flex-grow flex flex-col justify-center">
+            
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20 mb-12 md:mb-16">
                 
-                <!-- Hero Text -->
-                <div class="w-full md:w-3/5 text-center md:text-left order-2 md:order-1 animate-fade-in-up">
-                    <div class="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full border border-urban-blueLight/50 bg-urban-blueLight/10 text-urban-blueLight text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
-                        <span class="w-2 h-2 rounded-full bg-urban-blueLight animate-pulse-slow"></span>
-                        Dosen & Konsultan Ekonomi
-                    </div>
-                    
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-6 tracking-tight">
-                        TENAGA AHLI <span class="text-transparent bg-clip-text bg-gradient-to-r from-urban-blueLight to-cyan-300">EKONOMI PEMBANGUNAN</span> <br>
-                        & UMKM BERBASIS DIGITAL.
+                <!-- Teks Hero -->
+                <div class="w-full lg:w-3/5 text-center lg:text-left animate-fade-in-up bg-ocean-darkest/10 backdrop-blur-sm p-4 sm:p-6 rounded-2xl border border-white/5">
+                    <!-- Ubah teks di bawah ini untuk mengganti deskripsi singkat/headline -->
+                    <p class="text-ocean-light font-sans font-bold tracking-[0.2em] text-[10px] sm:text-xs md:text-sm uppercase mb-4 drop-shadow-md">Universitas Janabadra Yogyakarta</p>
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-white leading-tight mb-4 drop-shadow-lg">
+                        Dr. Erni Ummi Hasanah, <br class="hidden sm:block"><span class="text-transparent bg-clip-text bg-gradient-to-r from-ocean-light to-ocean-sand italic text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light">S.E., M.Si.</span>
                     </h1>
-                    
-                    <p class="text-base md:text-lg text-urban-silver font-normal max-w-xl mx-auto md:mx-0 leading-relaxed mb-10">
-                        Saya <strong class="text-white font-semibold">Dr. Erni Ummi Hasanah, S.E., M.Si.</strong> Lebih dari sekadar akademisi di Universitas Janabadra, saya memadukan kekuatan teoretis dan implementasi langsung di lapangan sebagai konsultan dan tenaga ahli pemberdayaan masyarakat.
-                    </p>
-                    
-                    <div class="flex flex-wrap justify-center md:justify-start gap-4">
-                        <a href="#tenaga-ahli" class="btn-corporate" title="Lihat Proyek Tenaga Ahli">
-                            Lihat Proyek Nyata
-                        </a>
-                        <a href="#contact" class="btn-corporate btn-outline" title="Hubungi Saya">
-                            Hubungi Saya
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Hero Image -->
-                <div class="w-full md:w-2/5 flex justify-center order-1 md:order-2 animate-fade-in-up" style="animation-delay: 0.2s;">
-                    <div class="dark-glass p-4 rounded-xl w-full max-w-[400px]">
-                        <div class="aspect-[4/5] w-full rounded-lg overflow-hidden relative shadow-inner bg-urban-darker">
-                            <img src="foto-profil.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop';" alt="Dr. Erni Ummi Hasanah, S.E., M.Si. - Dosen dan Pakar Ekonomi Pembangunan Universitas Janabadra" class="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105">
-                        </div>
-                        
-                        <div class="mt-6 border-t border-white/10 pt-4 flex flex-col gap-4">
-                            <div>
-                                <h2 class="text-white font-bold text-lg">Dr. Erni U.H.</h2>
-                                <p class="text-urban-blueLight text-xs font-semibold uppercase tracking-widest">Univ. Janabadra</p>
-                            </div>
-                            <div class="flex flex-wrap gap-4 text-urban-silver" aria-label="Tautan Sosial Media dan Portofolio">
-                                <a href="https://id.linkedin.com/in/erni-ummi-hasanah-a2365695" target="_blank" title="Profil LinkedIn Dr. Erni" aria-label="LinkedIn" class="hover:text-white transition-colors"><i class="fa-brands fa-linkedin text-xl"></i></a>
-                                <a href="https://www.instagram.com/erniummihasanah/" target="_blank" title="Instagram Resmi" aria-label="Instagram" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
-                                <a href="https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id" target="_blank" title="Publikasi Google Scholar" aria-label="Google Scholar" class="hover:text-white transition-colors"><i class="fa-solid fa-graduation-cap text-xl"></i></a>
-                                <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6023635" target="_blank" title="Profil SINTA Kemdikbud" aria-label="SINTA" class="hover:text-white transition-colors"><i class="fa-solid fa-chart-line text-xl"></i></a>
-                                <a href="https://garuda.kemdiktisaintek.go.id/author/view/6886879" target="_blank" title="Jurnal Garuda" aria-label="Garuda" class="hover:text-white transition-colors"><i class="fa-solid fa-feather text-xl"></i></a>
-                                <a href="https://ifory.id/profile/952a54e8c96beebb46516c224e24dab2" target="_blank" title="Profil IFORY" aria-label="IFORY" class="hover:text-white transition-colors"><i class="fa-solid fa-book-bookmark text-xl"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </header>
-
-        <!-- ABOUT SECTION -->
-        <section id="about" class="py-24 relative z-10 grid-bg">
-            <div class="max-w-7xl mx-auto px-6">
-                <div class="flex flex-col lg:flex-row gap-16 items-center reveal">
-                    
-                    <!-- Image Block (Animated SVG Profile Representation) -->
-                    <div class="w-full lg:w-5/12 flex justify-center relative">
-                        <div class="relative w-full max-w-[450px]">
-                            <!-- Decorative element -->
-                            <div class="absolute -top-4 -left-4 w-24 h-24 bg-urban-blueLight/10 rounded-full blur-xl"></div>
-                            <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-urban-blue/10 rounded-full blur-xl"></div>
-                            
-                            <div class="glass-card p-6 aspect-square flex flex-col items-center justify-center relative overflow-hidden bg-urban-dark/80 border border-urban-blueLight/30 rounded-xl" aria-hidden="true">
-                                <!-- Background Animation -->
-                                <div class="absolute inset-0 bg-gradient-to-tr from-urban-blue/30 to-cyan-500/10 animate-pulse-slow"></div>
-                                
-                                <!-- Circular animated rings -->
-                                <div class="absolute w-40 h-40 border-2 border-dashed border-cyan-400/30 rounded-full animate-[spin_10s_linear_infinite]"></div>
-                                <div class="absolute w-24 h-24 border-2 border-urban-blueLight/50 rounded-full animate-[ping_3s_ease-in-out_infinite]"></div>
-                                
-                                <!-- SVG Icon (Representing Global Economics / Network) -->
-                                <svg class="w-3/5 h-3/5 text-urban-blueLight anim-float relative z-10 drop-shadow-[0_0_15px_rgba(59,130,246,0.6)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A11.954 11.954 0 0112 15.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253" />
-                                </svg>
-                            </div>
-                            
-                            <!-- Floating Badge -->
-                            <div class="absolute -right-6 top-1/2 -translate-y-1/2 glass-card py-4 px-6 rounded-lg border-l-4 border-l-urban-blueLight hidden md:block text-center">
-                                <h3 class="text-xl font-black text-urban-dark">Wakil Dekan I</h3>
-                                <p class="text-xs font-bold text-urban-gray uppercase tracking-wider">FEB UJB</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Text Block -->
-                    <div class="w-full lg:w-7/12">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                            <span class="font-sans text-xs font-bold tracking-[0.2em] text-urban-blueLight uppercase">Profil Akademisi & Pendidik</span>
-                        </div>
-                        <h2 class="text-4xl md:text-5xl font-black text-urban-dark mb-6 tracking-tight">Dedikasi untuk Pendidikan & Ekonomi Daerah</h2>
-                        
-                        <div class="space-y-4 font-sans text-base text-urban-gray leading-relaxed mb-8">
-                            <p>
-                                Sebagai akademisi yang berakar kuat pada nilai-nilai praksis, saya mendedikasikan keahlian saya untuk mengajar di <strong>Program Studi S1 Ekonomi Pembangunan</strong> dan <strong>Magister Manajemen (Pascasarjana)</strong> di Universitas Janabadra Yogyakarta. Peran strategis saya sebagai <strong>Wakil Dekan I Fakultas Ekonomi dan Bisnis (FEB)</strong> memacu saya untuk terus merancang regulasi dan kurikulum yang responsif terhadap dinamika industri modern.
-                            </p>
-                            <p>
-                                Langkah saya tidak berhenti di ruang kelas. Sebagai <em>Knowledge Creator</em> dan pakar konsultan, saya senantiasa turun ke lapangan untuk meneliti dan membina produktivitas sumber daya manusia, mengembangkan tata kelola desa wisata, serta mempercepat langkah transformasi digital bagi UMKM di Indonesia.
-                            </p>
-                        </div>
-                        
-                        <!-- Education & Certification Grid -->
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-6 border-t border-urban-silver">
-                            <!-- Education -->
-                            <div class="glass-card p-6 rounded-lg">
-                                <div class="w-10 h-10 rounded bg-urban-blueLight/10 flex items-center justify-center text-urban-blueLight mb-4">
-                                    <i class="fa-solid fa-graduation-cap text-xl" aria-hidden="true"></i>
-                                </div>
-                                <h3 class="font-bold text-urban-dark text-lg mb-2">Riwayat Pendidikan</h3>
-                                <ul class="text-xs text-urban-gray space-y-2 leading-relaxed font-medium">
-                                    <li><strong>S3 Ilmu Ekonomi (Doktor)</strong><br>Universitas Sebelas Maret (UNS)</li>
-                                    <li><strong>S2 Magister Sains (M.Si.)</strong><br>Universitas Gadjah Mada (UGM)</li>
-                                    <li><strong>S1 Sarjana Ekonomi (S.E.)</strong><br>Universitas Brawijaya (UB)</li>
-                                </ul>
-                            </div>
-
-                            <!-- Identitas Akademik -->
-                            <div class="glass-card p-6 rounded-lg">
-                                <div class="w-10 h-10 rounded bg-urban-blueLight/10 flex items-center justify-center text-urban-blueLight mb-4">
-                                    <i class="fa-solid fa-id-card text-xl" aria-hidden="true"></i>
-                                </div>
-                                <h3 class="font-bold text-urban-dark text-lg mb-2">Aktivitas Tri Dharma</h3>
-                                <ul class="text-xs text-urban-gray space-y-2 leading-relaxed font-medium">
-                                    <li>• <strong>ID SINTA:</strong> 6023635 | <strong>Scopus:</strong> 57211659035</li>
-                                    <li>• Penggerak riset di platform <strong>Google Scholar</strong> & <strong>Garuda</strong>.</li>
-                                    <li>• Publikasi jurnal bereputasi tinggi.</li>
-                                    <li>• Mentor utama Program Kreativitas Mahasiswa (PKM).</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <!-- PREMIUM EXPERT SECTION (EMERALD, GOLD, WHITE) -->
-        <section id="tenaga-ahli" class="py-24 relative z-10 bg-emerald-950 text-white overflow-hidden shadow-2xl">
-            <!-- Decorative Background Gradients (Emerald & Gold) -->
-            <div class="absolute inset-0 z-0 pointer-events-none">
-                <div class="absolute -top-1/4 -right-1/4 w-[60%] h-[60%] bg-emerald-700/30 rounded-full blur-[120px] mix-blend-screen"></div>
-                <div class="absolute bottom-[-10%] -left-[10%] w-[50%] h-[50%] bg-amber-500/15 rounded-full blur-[100px] mix-blend-screen"></div>
-            </div>
-
-            <div class="max-w-7xl mx-auto px-6 relative z-10">
-                <!-- 1. Hero Headline (Impact Statement) -->
-                <div class="text-center max-w-4xl mx-auto mb-20 reveal">
-                    <div class="inline-flex items-center justify-center gap-2 px-5 py-2 mb-6 rounded-full border border-amber-400/50 bg-amber-500/10 text-amber-400 text-xs font-bold uppercase tracking-widest backdrop-blur-sm">
-                        <i class="fa-solid fa-star" aria-hidden="true"></i> Tenaga Ahli & Konsultan Profesional
-                    </div>
-                    <h2 class="text-4xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight text-white tracking-tight">
-                        Transformasi Ekonomi Berbasis Masyarakat melalui <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-amber-400">Inovasi, Teknologi, dan Kolaborasi Nyata</span>
+                    <h2 class="text-base sm:text-lg md:text-xl font-sans font-medium text-ocean-surf mb-6 border-l-4 border-ocean-sand pl-3 sm:pl-4 ml-auto mr-auto lg:ml-0 max-w-fit lg:max-w-full">
+                        Dosen, Peneliti, dan Praktisi Ekonomi Pembangunan
                     </h2>
-                    <p class="text-emerald-100/90 text-base md:text-lg mb-10 leading-relaxed max-w-3xl mx-auto">
-                        Dr. Erni Ummi Hasanah adalah pakar yang menjembatani riset akademik dan implementasi lapangan. Memimpin berbagai proyek strategis dari tingkat desa hingga panggung internasional dalam optimalisasi ekonomi sirkular, digitalisasi UMKM, serta pembangunan berkelanjutan.
+                    <p class="text-xs sm:text-sm md:text-base text-ocean-cyan font-sans leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8 sm:mb-10 opacity-90">
+                        Berpengalaman dalam ekonomi pembangunan, perencanaan wilayah, transportasi, pemberdayaan masyarakat, dan riset kebijakan. Mendedikasikan keilmuan untuk kemajuan akademik dan solusi nyata bagi masyarakat sejak 1993.
                     </p>
-                    <div class="flex flex-wrap justify-center gap-4">
-                        <a href="#featured-projects" class="px-8 py-4 bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-white font-bold rounded-full shadow-[0_10px_20px_rgba(16,185,129,0.3)] transition-all hover:-translate-y-1">
-                            Lihat Bukti Nyata <i class="fa-solid fa-arrow-down ml-2" aria-hidden="true"></i>
-                        </a>
-                        <a href="#contact" class="px-8 py-4 bg-transparent border-2 border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-emerald-950 font-bold rounded-full transition-all hover:-translate-y-1">
-                            Kolaborasi Bersama <i class="fa-solid fa-handshake ml-2" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- 2. Impact Statistics (Animated Counter) -->
-                <div class="grid grid-cols-2 md:grid-cols-5 gap-6 mb-24 reveal border-y border-emerald-800/50 py-12 relative">
-                    <!-- Stat 1 -->
-                    <div class="text-center p-2">
-                        <h3 class="text-4xl md:text-5xl font-black text-amber-400 mb-2"><span class="counter" data-target="300">0</span>+</h3>
-                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-200">Peserta Proyek</p>
-                    </div>
-                    <!-- Stat 2 -->
-                    <div class="text-center p-2">
-                        <h3 class="text-4xl md:text-5xl font-black text-amber-400 mb-2"><span class="counter" data-target="50">0</span>+</h3>
-                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-200">UMKM Terdampak</p>
-                    </div>
-                    <!-- Stat 3 -->
-                    <div class="text-center p-2">
-                        <h3 class="text-4xl md:text-5xl font-black text-amber-400 mb-2"><span class="counter" data-target="10">0</span>+</h3>
-                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-200">Desa Binaan</p>
-                    </div>
-                    <!-- Stat 4 -->
-                    <div class="text-center p-2">
-                        <h3 class="text-4xl md:text-5xl font-black text-amber-400 mb-2"><span class="counter" data-target="5">0</span>+</h3>
-                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-200">Program Strategis</p>
-                    </div>
-                    <!-- Stat 5 -->
-                    <div class="text-center p-2 col-span-2 md:col-span-1">
-                        <div class="flex justify-center mb-3">
-                            <i class="fa-solid fa-globe text-4xl md:text-5xl text-amber-400" aria-hidden="true"></i>
-                        </div>
-                        <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-200">Skala Intl & Nasional</p>
-                    </div>
-                </div>
-
-                <!-- 3. Core Expertise (Icon + Text Minimalist) -->
-                <div class="mb-24 reveal">
-                    <div class="text-center mb-10">
-                        <h3 class="text-2xl font-bold text-white mb-2">Area Intervensi Utama</h3>
-                        <p class="text-emerald-300/80 text-sm">Pilar fokus dalam menggerakkan ekonomi berbasis akar rumput.</p>
-                    </div>
-                    <div class="flex flex-wrap justify-center gap-4 md:gap-8">
-                        <div class="flex items-center gap-3 px-5 py-3 rounded-full border border-emerald-700/50 bg-emerald-900/40">
-                            <i class="fa-solid fa-chart-pie text-amber-400 text-lg" aria-hidden="true"></i> <span class="text-sm font-semibold">Ekonomi Pembangunan</span>
-                        </div>
-                        <div class="flex items-center gap-3 px-5 py-3 rounded-full border border-emerald-700/50 bg-emerald-900/40">
-                            <i class="fa-solid fa-mobile-screen text-amber-400 text-lg" aria-hidden="true"></i> <span class="text-sm font-semibold">Transformasi Digital UMKM</span>
-                        </div>
-                        <div class="flex items-center gap-3 px-5 py-3 rounded-full border border-emerald-700/50 bg-emerald-900/40">
-                            <i class="fa-solid fa-recycle text-amber-400 text-lg" aria-hidden="true"></i> <span class="text-sm font-semibold">Circular Economy</span>
-                        </div>
-                        <div class="flex items-center gap-3 px-5 py-3 rounded-full border border-emerald-700/50 bg-emerald-900/40">
-                            <i class="fa-solid fa-map-location-dot text-amber-400 text-lg" aria-hidden="true"></i> <span class="text-sm font-semibold">Desa Wisata</span>
-                        </div>
-                        <div class="flex items-center gap-3 px-5 py-3 rounded-full border border-emerald-700/50 bg-emerald-900/40">
-                            <i class="fa-solid fa-hands-holding-circle text-amber-400 text-lg" aria-hidden="true"></i> <span class="text-sm font-semibold">Community Development</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 4. Featured Projects (Grid / Card Slider Modern) -->
-                <div id="featured-projects" class="mb-24 pt-10">
-                    <div class="flex items-center gap-3 mb-10 reveal">
-                        <div class="h-[2px] w-12 bg-amber-400"></div>
-                        <span class="font-sans text-sm font-bold tracking-[0.2em] text-amber-400 uppercase">Portfolio Pengabdian & Proyek</span>
-                    </div>
                     
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        
-                        <!-- Proyek 1 -->
-                        <article class="emerald-glass p-8 rounded-2xl reveal group">
-                            <div class="flex justify-between items-start mb-6">
-                                <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center text-amber-400 text-xl border border-amber-400/30">
-                                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
-                                </div>
-                                <span class="text-[10px] font-bold bg-emerald-800/50 px-3 py-1 rounded text-emerald-200">2025</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Circular Economy Bantul</h4>
-                            <p class="text-xs font-semibold text-emerald-300 mb-4 tracking-wide uppercase">Skala: Kabupaten | Peran: Project Initiator</p>
-                            <p class="text-sm text-emerald-100/70 mb-6 leading-relaxed">
-                                Membangun ekosistem <em class="text-white">Zero Waste Village</em> dan optimalisasi Bank Sampah terpadu.
-                            </p>
-                            <div class="pt-4 border-t border-emerald-800/50">
-                                <span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-check-circle mr-1" aria-hidden="true"></i> Green Economy Implementation</span>
-                            </div>
-                        </article>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3 sm:gap-4 font-sans relative z-20">
+                        <a href="#proyek" class="btn-gradient px-6 sm:px-8 py-3 sm:py-3.5 font-bold text-xs sm:text-sm uppercase tracking-wider rounded-full w-full sm:w-auto">
+                            Eksplorasi Proyek
+                        </a>
+                        <a href="#karya" class="px-6 sm:px-8 py-3 sm:py-3.5 bg-transparent border border-ocean-light text-ocean-light font-bold text-xs sm:text-sm uppercase tracking-wider rounded-full transition-all hover:bg-ocean-light hover:text-ocean-darkest w-full sm:w-auto">
+                            Lihat Publikasi
+                        </a>
+                    </div>
 
-                        <!-- Proyek 2 -->
-                        <article class="emerald-glass p-8 rounded-2xl reveal group" style="transition-delay: 100ms;">
-                            <div class="flex justify-between items-start mb-6">
-                                <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center text-amber-400 text-xl border border-amber-400/30">
-                                    <i class="fa-solid fa-store" aria-hidden="true"></i>
-                                </div>
-                                <span class="text-[10px] font-bold bg-emerald-800/50 px-3 py-1 rounded text-emerald-200">2025</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Digitalisasi UMKM</h4>
-                            <p class="text-xs font-semibold text-emerald-300 mb-4 tracking-wide uppercase">Skala: Regional | Peran: Lead Consultant</p>
-                            <p class="text-sm text-emerald-100/70 mb-6 leading-relaxed">
-                                Menginisiasi pendampingan peningkatan omzet melalui visual <em>branding digital</em> dan pemanfaatan platform e-commerce.
-                            </p>
-                            <div class="pt-4 border-t border-emerald-800/50">
-                                <span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-check-circle mr-1" aria-hidden="true"></i> Marketplace & Digital Payment</span>
-                            </div>
-                        </article>
-
-                        <!-- Proyek 3 -->
-                        <article class="emerald-glass p-8 rounded-2xl reveal group" style="transition-delay: 200ms;">
-                            <div class="flex justify-between items-start mb-6">
-                                <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center text-amber-400 text-xl border border-amber-400/30">
-                                    <i class="fa-solid fa-microchip" aria-hidden="true"></i>
-                                </div>
-                                <span class="text-[10px] font-bold bg-emerald-800/50 px-3 py-1 rounded text-emerald-200">2024</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Smart Village IoT</h4>
-                            <p class="text-xs font-semibold text-emerald-300 mb-4 tracking-wide uppercase">Skala: Kawasan Desa | Peran: Project Leader</p>
-                            <p class="text-sm text-emerald-100/70 mb-6 leading-relaxed">
-                                Mendorong integrasi teknologi terotomatisasi ke dalam jantung urat nadi ekonomi lokal berbasis pertanian.
-                            </p>
-                            <div class="pt-4 border-t border-emerald-800/50">
-                                <span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-check-circle mr-1" aria-hidden="true"></i> Inovasi IoT + Ekonomi Desa</span>
-                            </div>
-                        </article>
-
-                        <!-- Proyek 4 -->
-                        <article class="emerald-glass p-8 rounded-2xl reveal group">
-                            <div class="flex justify-between items-start mb-6">
-                                <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center text-amber-400 text-xl border border-amber-400/30">
-                                    <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
-                                </div>
-                                <span class="text-[10px] font-bold bg-emerald-800/50 px-3 py-1 rounded text-emerald-200">2024</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Intl. Community Dev. (Malaysia)</h4>
-                            <p class="text-xs font-semibold text-emerald-300 mb-4 tracking-wide uppercase">Skala: Internasional | Peran: Speaker & Expert</p>
-                            <p class="text-sm text-emerald-100/70 mb-6 leading-relaxed">
-                                Melakukan transfer keilmuan (*knowledge*) mengenai tata kelola BUMDes dan daya saing ekonomi pedesaan di level ASEAN.
-                            </p>
-                            <div class="pt-4 border-t border-emerald-800/50">
-                                <span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-check-circle mr-1" aria-hidden="true"></i> Global Collaboration</span>
-                            </div>
-                        </article>
-
-                        <!-- Proyek 5 -->
-                        <article class="emerald-glass p-8 rounded-2xl reveal group" style="transition-delay: 100ms;">
-                            <div class="flex justify-between items-start mb-6">
-                                <div class="w-12 h-12 rounded-full bg-amber-400/20 flex items-center justify-center text-amber-400 text-xl border border-amber-400/30">
-                                    <i class="fa-solid fa-mountain-sun" aria-hidden="true"></i>
-                                </div>
-                                <span class="text-[10px] font-bold bg-emerald-800/50 px-3 py-1 rounded text-emerald-200">2023-2024</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">Desa Wisata Development</h4>
-                            <p class="text-xs font-semibold text-emerald-300 mb-4 tracking-wide uppercase">Skala: Multi Desa | Dampak: Ekonomi & Pariwisata</p>
-                            <p class="text-sm text-emerald-100/70 mb-6 leading-relaxed">
-                                Membangkitkan denyut ekonomi kreatif dan kesiapan SDM pariwisata dalam mengelola destinasi wisata lokal.
-                            </p>
-                            <div class="pt-4 border-t border-emerald-800/50">
-                                <span class="text-xs font-bold text-amber-400"><i class="fa-solid fa-check-circle mr-1" aria-hidden="true"></i> 300+ Warga Terlibat Aktif</span>
-                            </div>
-                        </article>
-
-                        <!-- CTA Box -->
-                        <div class="emerald-glass p-8 rounded-2xl reveal flex flex-col justify-center items-center text-center group bg-gradient-to-br from-emerald-800/40 to-transparent border-dashed" style="transition-delay: 200ms;">
-                            <div class="w-16 h-16 rounded-full bg-emerald-700/50 flex items-center justify-center text-white text-2xl mb-4 group-hover:scale-110 group-hover:bg-amber-400 group-hover:text-emerald-950 transition-all">
-                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                            </div>
-                            <h4 class="text-lg font-bold text-white mb-2">Punya Proyek Serupa?</h4>
-                            <p class="text-sm text-emerald-200 mb-4">Mari ciptakan dampak yang lebih luas bersama.</p>
-                            <a href="#contact" class="text-amber-400 font-bold hover:underline">Diskusikan Ide Anda</a>
-                        </div>
-
+                    <!-- 
+                    ======================================================================
+                    TUTORIAL: TAUTAN SOSIAL MEDIA
+                    ======================================================================
+                    Ganti URL href="..." dengan link profil yang sesungguhnya.
+                    Jika ada ikon yang tidak ingin dipakai, cukup hapus baris <a href...> nya.
+                    -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 sm:gap-3 mt-8 relative z-20" aria-label="Samfélagsmiðlar">
+                        <a href="https://web.facebook.com/erniummi.hasanah" target="_blank" title="Facebook" aria-label="Facebook" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-brands fa-facebook text-base sm:text-lg"></i></a>
+                        <a href="https://www.instagram.com/erniummihasanah/" target="_blank" title="Instagram Resmi" aria-label="Instagram" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-brands fa-instagram text-base sm:text-lg"></i></a>
+                        <a href="https://www.linkedin.com/in/erni-ummi-hasanah-a2365695/" target="_blank" title="Profil LinkedIn Dr. Erni" aria-label="LinkedIn" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-brands fa-linkedin-in text-base sm:text-lg"></i></a>
+                        <a href="https://ifory.id/profile/952a54e8c96beebb46516c224e24dab2" target="_blank" title="Profil IFORY" aria-label="IFORY" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-solid fa-book-bookmark text-base sm:text-lg"></i></a>
+                        <a href="https://garuda.kemdiktisaintek.go.id/author/view/6886879" target="_blank" title="Jurnal Garuda" aria-label="Garuda" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-solid fa-feather text-base sm:text-lg"></i></a>
+                        <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6023635" target="_blank" title="Profil SINTA Kemdikbud" aria-label="SINTA" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-solid fa-chart-line text-base sm:text-lg"></i></a>
+                        <a href="https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id" target="_blank" title="Publikasi Google Scholar" aria-label="Google Scholar" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-white/20 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all"><i class="fa-solid fa-graduation-cap text-base sm:text-lg"></i></a>
                     </div>
                 </div>
 
-                <!-- 5. Value Proposition (Highlight Box) -->
-                <div class="reveal">
-                    <div class="bg-gradient-to-br from-emerald-700 to-emerald-900 border border-amber-400/40 p-10 md:p-16 rounded-[2rem] text-center shadow-[0_20px_50px_rgba(4,47,46,0.8)] relative overflow-hidden">
-                        <!-- Accent Line -->
-                        <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-emerald-900 via-amber-400 to-emerald-900"></div>
-                        <!-- Icon Watermark -->
-                        <i class="fa-solid fa-quote-left absolute -top-4 -left-2 text-[150px] text-white/5 -rotate-12 pointer-events-none" aria-hidden="true"></i>
+                <!-- 
+                ======================================================================
+                TUTORIAL: PENGATURAN FOTO PROFIL
+                ======================================================================
+                Pastikan Anda memiliki file foto bernama "foto-profil.jpg" di dalam
+                folder yang sama dengan file index.html ini agar foto bisa muncul.
+                -->
+                <div class="w-full lg:w-2/5 flex justify-center animate-fade-in-up relative z-20 mt-8 lg:mt-0" style="animation-delay: 0.2s;">
+                    <div class="relative w-64 h-72 sm:w-72 sm:h-80 md:w-80 md:h-96 lg:w-96 lg:h-[30rem] animate-float">
+                        <div class="absolute inset-0 border border-ocean-sand rounded-xl translate-x-3 translate-y-3 sm:translate-x-4 sm:translate-y-4 shadow-[0_0_20px_rgba(229,192,123,0.2)]"></div>
+                        <div class="absolute inset-0 bg-ocean-dark rounded-xl overflow-hidden shadow-2xl z-10 border border-white/10">
+                            <!-- Ganti foto dengan nama file yang sesuai -->
+                            <img src="foto-profil.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop';" alt="Dr. Erni Ummi Hasanah, S.E., M.Si." loading="lazy" class="w-full h-full object-cover object-top hover:scale-105 transition-all duration-700">
+                        </div>
+                        <!-- Badge Jabatan -->
+                        <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-white/95 backdrop-blur-md p-3 sm:p-4 rounded-xl shadow-2xl z-20 border border-white/50 flex items-center gap-3 sm:gap-4 hover:-translate-y-2 transition-transform">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-ocean-darkest to-ocean-main rounded-full flex items-center justify-center text-ocean-sand shadow-inner">
+                                <i class="fa-solid fa-award text-lg sm:text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-ocean-darkest font-bold text-xs sm:text-sm uppercase tracking-widest">Lektor Kepala</p>
+                                <p class="text-ocean-main font-serif text-[10px] sm:text-xs italic mt-0.5">Assistant Professor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- 
+            ======================================================================
+            TUTORIAL: METRIK / STATISTIK GLOBAL (Di bawah Foto Hero)
+            ======================================================================
+            Ubah angka pada atribut data-target="ANGKA" untuk mengubah angka 
+            maksimal yang akan dihitung maju oleh Javascript.
+            -->
+            <div class="w-full bg-white/10 backdrop-blur-md rounded-2xl shadow-lg border border-white/20 p-6 md:p-10 animate-fade-in-up relative z-20 mt-4 md:mt-8" style="animation-delay: 0.4s;">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 divide-x-0 md:divide-x divide-white/20 text-center font-sans">
+                    <div class="px-2">
+                        <!-- Ubah data-target="30" -->
+                        <h3 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-ocean-sand mb-1 sm:mb-2"><span class="stat-counter" data-target="30">0</span>+</h3>
+                        <p class="text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-widest text-ocean-light">Tahun Pengabdian Akademik</p>
+                    </div>
+                    <div class="px-2">
+                        <h3 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-ocean-sand mb-1 sm:mb-2"><span class="stat-counter" data-target="65">0</span>+</h3>
+                        <p class="text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-widest text-ocean-light">Publikasi, Jurnal & Buku</p>
+                    </div>
+                    <div class="px-2 mt-4 md:mt-0">
+                        <h3 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-ocean-sand mb-1 sm:mb-2"><span class="stat-counter" data-target="45">0</span>+</h3>
+                        <p class="text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-widest text-ocean-light">Proyek Riset & Konsultansi</p>
+                    </div>
+                    <div class="px-2 mt-4 md:mt-0">
+                        <h3 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-ocean-sand mb-1 sm:mb-2"><span class="stat-counter" data-target="350">0</span>+</h3>
+                        <p class="text-[9px] sm:text-[10px] md:text-xs font-bold uppercase tracking-widest text-ocean-light">Sitasi Akademik Global</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- 
+    ======================================================================
+    TUTORIAL: SECTION PROFIL (TENTANG SAYA) & DATA PRIBADI
+    ======================================================================
+    -->
+    <section id="profil" class="pt-20 pb-20 md:pt-32 md:pb-32 bg-ocean-surf relative z-20 section-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal">
+            <div class="flex flex-col lg:flex-row gap-10 lg:gap-16">
+                
+                <!-- Prófílsaga (Narasi Profil Panjang) -->
+                <div class="w-full lg:w-7/12 bg-white p-6 sm:p-8 md:p-12 rounded-2xl shadow-sm border border-ocean-cyan/20 relative">
+                    <div class="absolute -top-4 -left-4 w-12 h-12 bg-ocean-light rounded-full mix-blend-multiply filter blur-xl opacity-70"></div>
+                    <div class="accent-line"></div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-ocean-darkest mb-6 sm:mb-8">Profil Akademik & Profesional</h2>
+                    
+                    <!-- Ubah narasi panjang tentang beliau di bawah ini -->
+                    <div class="space-y-4 sm:space-y-5 text-ocean-textMuted font-sans text-sm sm:text-base leading-relaxed text-justify">
+                        <p>
+                            Dr. Erni Ummi Hasanah, S.E., M.Si. adalah dosen senior, peneliti berdedikasi, dan praktisi ahli di Fakultas Ekonomi dan Bisnis, Universitas Janabadra. Mengabdi sebagai staf pengajar sejak tahun 1993, beliau memiliki rekam jejak panjang sebagai Tenaga Ahli dan *Team Leader* dalam berbagai proyek strategis pemerintah sejak tahun 2005.
+                        </p>
+                        <p>
+                            Berakar pada keilmuan <strong class="text-ocean-dark">Ekonomi Pembangunan</strong>, beliau secara konsisten menjembatani teori akademik dengan realitas di lapangan. Kiprahnya meluas ke sektor perencanaan wilayah, evaluasi sistem transportasi, studi kelayakan investasi, pemberdayaan UMKM, hingga revitalisasi pasar tradisional di berbagai daerah di Indonesia.
+                        </p>
+                        <p>
+                            Sebagai wujud implementasi Tri Dharma Perguruan Tinggi, beliau aktif menghasilkan publikasi ilmiah di jurnal bereputasi, menyusun buku referensi akademik, serta turun langsung merancang dan mengawal program pengabdian kepada masyarakat demi mewujudkan kemandirian ekonomi lokal.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Upplýsingakassi (Kotak Data Pribadi) -->
+                <div class="w-full lg:w-5/12">
+                    <div class="bg-gradient-to-br from-ocean-darkest to-ocean-dark p-6 sm:p-8 md:p-10 rounded-2xl shadow-2xl relative overflow-hidden text-white h-full">
+                        <div class="absolute top-0 right-0 w-40 h-40 bg-ocean-light/10 rounded-full blur-3xl"></div>
+                        <div class="absolute bottom-0 left-0 w-32 h-32 bg-ocean-sand/10 rounded-full blur-2xl"></div>
                         
-                        <h3 class="text-2xl md:text-4xl font-bold text-white leading-relaxed relative z-10 tracking-tight">
-                            <span class="text-amber-400">"</span> Bukan hanya akademisi, tetapi <span class="text-amber-400 border-b-2 border-amber-400/50 pb-1">penggerak perubahan ekonomi berbasis solusi nyata</span> yang menghubungkan riset, teknologi, dan pemberdayaan masyarakat. <span class="text-amber-400">"</span>
+                        <h3 class="text-lg sm:text-xl font-serif font-bold text-ocean-sand mb-6 border-b border-white/20 pb-4 relative z-10 flex items-center gap-3">
+                            <i class="fa-solid fa-address-card"></i> Informasi Personal
                         </h3>
+                        
+                        <!-- List Informasi Personal -->
+                        <ul class="space-y-5 sm:space-y-6 font-sans text-xs sm:text-sm text-ocean-cyan relative z-10">
+                            <li class="flex gap-3 sm:gap-4">
+                                <i class="fa-solid fa-user-tie text-ocean-light mt-1 w-5 text-center"></i>
+                                <div>
+                                    <span class="block text-[9px] sm:text-[10px] font-bold text-ocean-light uppercase tracking-widest mb-1">Nama Lengkap & Gelar</span>
+                                    <span class="text-white font-medium text-sm sm:text-base">Dr. Erni Ummi Hasanah, S.E., M.Si.</span>
+                                </div>
+                            </li>
+                            <li class="flex gap-3 sm:gap-4">
+                                <i class="fa-solid fa-briefcase text-ocean-sand mt-1 w-5 text-center"></i>
+                                <div>
+                                    <span class="block text-[9px] sm:text-[10px] font-bold text-ocean-light uppercase tracking-widest mb-1">Jabatan & Program Studi</span>
+                                    <span class="text-white font-medium">Lektor Kepala / Dosen Ekonomi Pembangunan</span>
+                                </div>
+                            </li>
+                            <li class="flex gap-3 sm:gap-4">
+                                <i class="fa-solid fa-building-columns text-ocean-light mt-1 w-5 text-center"></i>
+                                <div>
+                                    <span class="block text-[9px] sm:text-[10px] font-bold text-ocean-light uppercase tracking-widest mb-1">Fakultas & Institusi</span>
+                                    <span class="text-white font-medium">Fakultas Ekonomi dan Bisnis<br>Universitas Janabadra</span>
+                                </div>
+                            </li>
+                            <li class="flex gap-3 sm:gap-4">
+                                <i class="fa-solid fa-envelope text-ocean-sand mt-1 w-5 text-center"></i>
+                                <div class="break-all">
+                                    <span class="block text-[9px] sm:text-[10px] font-bold text-ocean-light uppercase tracking-widest mb-1">Email Resmi</span>
+                                    <!-- Edit "mailto:" jika email berubah -->
+                                    <a href="mailto:erni_uh@janabadra.ac.id?subject=Konsultasi%20Akademik%20dan%20Riset" class="text-ocean-sand hover:text-white transition-colors font-medium">erni_uh@janabadra.ac.id</a>
+                                </div>
+                            </li>
+                            <li class="flex gap-3 sm:gap-4">
+                                <i class="fa-solid fa-location-dot text-ocean-light mt-1 w-5 text-center"></i>
+                                <div>
+                                    <span class="block text-[9px] sm:text-[10px] font-bold text-ocean-light uppercase tracking-widest mb-1">Alamat Kantor</span>
+                                    <span class="text-white font-medium line-clamp-2">Universitas Janabadra, Jl. TR. Mataram 55-57 Yogyakarta</span>
+                                </div>
+                            </li>
+                        </ul>
                     </div>
                 </div>
 
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- METRICS BANNER SECTION (Academics) -->
-        <section class="py-12 relative z-10 economy-bg border-y border-white/10">
-            <div class="profile-overlay opacity-95"></div>
-            <div class="max-w-7xl mx-auto px-6 relative z-10">
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 divide-x-0 md:divide-x divide-white/20 text-center reveal">
-                    <div class="p-4">
-                        <h3 class="text-4xl md:text-5xl font-black text-white mb-2"><span class="counter" data-target="52">0</span><span class="text-urban-blueLight">+</span></h3>
-                        <p class="text-[10px] font-bold text-urban-gray uppercase tracking-widest mt-2">Publikasi Akademik</p>
-                    </div>
-                    <div class="p-4">
-                        <h3 class="text-4xl md:text-5xl font-black text-white mb-2"><span class="counter" data-target="4">0</span></h3>
-                        <p class="text-[10px] font-bold text-urban-gray uppercase tracking-widest mt-2">Jurnal Scopus</p>
-                    </div>
-                    <div class="p-4">
-                        <h3 class="text-4xl md:text-5xl font-black text-white mb-2"><span class="counter" data-target="244">0</span><span class="text-urban-blueLight">+</span></h3>
-                        <p class="text-[10px] font-bold text-urban-gray uppercase tracking-widest mt-2">Sitasi Terindeks</p>
-                    </div>
-                    <div class="p-4">
-                        <h3 class="text-4xl md:text-5xl font-black text-white mb-2"><span class="counter" data-target="3">0</span></h3>
-                        <p class="text-[10px] font-bold text-urban-gray uppercase tracking-widest mt-2">Karya Buku & HAKI</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <!-- 
+    ======================================================================
+    TUTORIAL: SECTION PENDIDIKAN & KEAHLIAN UTAMA
+    ======================================================================
+    -->
+    <section id="keahlian" class="py-20 md:py-32 bg-gradient-to-br from-ocean-darkest via-[#153456] to-ocean-dark text-white relative border-y border-ocean-light/20">
+        <!-- SVG Goresan Melengkung di Latar -->
+        <svg class="absolute left-0 bottom-0 w-full md:w-1/2 h-full opacity-5 pointer-events-none text-ocean-sand" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path class="goresan-salju" d="M100,100 C70,80 30,80 0,50 L0,100 Z" fill="currentColor"/>
+        </svg>
 
-        <!-- SERVICES / CORE COMPETENCIES SECTION -->
-        <section id="services" class="py-24 relative z-10 bg-urban-dark text-white economy-bg">
-            <div class="profile-overlay opacity-95"></div>
-            <div class="max-w-7xl mx-auto px-6 relative z-10 reveal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal relative z-10">
+            <div class="flex flex-col lg:flex-row gap-12 lg:gap-16">
                 
-                <div class="text-center mb-16">
-                    <div class="flex items-center justify-center gap-3 mb-4">
-                        <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                        <h2 class="font-sans text-xs font-bold tracking-[0.2em] text-urban-blueLight uppercase">Kepakaran Akademik</h2>
-                        <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                    </div>
-                    <h3 class="text-4xl md:text-5xl font-black mb-4 tracking-tight">Fokus Riset Keilmuan</h3>
-                    <p class="text-urban-silver max-w-2xl mx-auto text-sm leading-relaxed">Meramu analisis keilmuan mendalam untuk menghasilkan paper akademik dan solusi strategis dalam pengelolaan SDM serta ketahanan ekonomi lokal.</p>
-                </div>
-
-                <!-- Services Grid -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Menntunarsaga (Tímalína Pendidikan S3, S2, S1) -->
+                <div class="w-full lg:w-5/12">
+                    <div class="accent-line"></div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-white mb-8 sm:mb-10">Riwayat Pendidikan</h2>
                     
-                    <!-- Card 1 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group">
-                        <i class="fa-solid fa-map-location-dot text-4xl text-urban-blueLight mb-6 group-hover:scale-110 transition-transform" aria-hidden="true"></i>
-                        <h4 class="text-xl font-bold mb-3">Ekonomi Pembangunan Daerah</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Berfokus pada analisis struktur ekonomi lokal yang berkelanjutan, perancangan kawasan wisata terpadu, dan implementasi kerangka kerja ekonomi sirkular (<em>circular economy</em>).</p>
-                    </article>
+                    <div class="relative border-l border-ocean-light/20 ml-3 space-y-6 sm:space-y-8 font-sans">
+                        <!-- S3 -->
+                        <div class="relative pl-6 sm:pl-8 group">
+                            <!-- Titik timeline -->
+                            <div class="timeline-dot timeline-dot-dark group-hover:scale-125 transition-transform duration-300 bg-ocean-sand"></div>
+                            <!-- Kotak Edukasi -->
+                            <div class="bg-ocean-darkest/60 backdrop-blur-sm p-5 sm:p-6 rounded-xl border border-white/5 hover:border-ocean-sand/50 transition-colors shadow-lg">
+                                <span class="inline-block px-3 py-1 bg-ocean-sand/20 text-ocean-sand text-[9px] sm:text-[10px] font-bold uppercase tracking-widest rounded-full mb-2 sm:mb-3">S3 / Doktoral (2012-2019)</span>
+                                <h3 class="text-base sm:text-lg font-bold text-white mb-1">Program Doktor Ilmu Ekonomi</h3>
+                                <p class="text-xs sm:text-sm text-ocean-light font-medium">Universitas Sebelas Maret (UNS)</p>
+                            </div>
+                        </div>
+                        <!-- S2 -->
+                        <div class="relative pl-6 sm:pl-8 group">
+                            <div class="timeline-dot timeline-dot-dark group-hover:scale-125 transition-transform duration-300 bg-ocean-cyan"></div>
+                            <div class="bg-ocean-darkest/60 backdrop-blur-sm p-5 sm:p-6 rounded-xl border border-white/5 hover:border-ocean-cyan/50 transition-colors shadow-lg">
+                                <span class="inline-block px-3 py-1 bg-ocean-light/20 text-ocean-light text-[9px] sm:text-[10px] font-bold uppercase tracking-widest rounded-full mb-2 sm:mb-3">S2 / Magister (2000-2003)</span>
+                                <h3 class="text-base sm:text-lg font-bold text-white mb-1">Magister Sains (M.Si.)</h3>
+                                <p class="text-xs sm:text-sm text-ocean-light font-medium">Universitas Gadjah Mada (UGM)</p>
+                            </div>
+                        </div>
+                        <!-- S1 -->
+                        <div class="relative pl-6 sm:pl-8 group">
+                            <div class="timeline-dot timeline-dot-dark group-hover:scale-125 transition-transform duration-300 bg-ocean-main"></div>
+                            <div class="bg-ocean-darkest/60 backdrop-blur-sm p-5 sm:p-6 rounded-xl border border-white/5 hover:border-ocean-main/50 transition-colors shadow-lg">
+                                <span class="inline-block px-3 py-1 bg-white/10 text-white text-[9px] sm:text-[10px] font-bold uppercase tracking-widest rounded-full mb-2 sm:mb-3">S1 / Sarjana (1987-1993)</span>
+                                <h3 class="text-base sm:text-lg font-bold text-white mb-1">Fakultas Ekonomi</h3>
+                                <p class="text-xs sm:text-sm text-ocean-light font-medium">Universitas Brawijaya (UB)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- Card 2 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group">
-                        <i class="fa-solid fa-store text-4xl text-urban-blueLight mb-6 group-hover:scale-110 transition-transform" aria-hidden="true"></i>
-                        <h4 class="text-xl font-bold mb-3">Pemberdayaan UMKM Koperasi</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Meningkatkan skala dan daya saing wirausahawan kecil melalui pendampingan legalitas, penerapan strategi pasar <em>Blue Ocean</em>, serta taktik pemasaran komprehensif.</p>
-                    </article>
+                <!-- Sérfræðisvið (Area Keahlian) -->
+                <!-- Tambah atau hapus elemen <div> class="flex items-start..." jika ada keahlian lain -->
+                <div class="w-full lg:w-7/12">
+                    <div class="accent-line"></div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-white mb-8 sm:mb-10">Bidang Keahlian Utama</h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 font-sans">
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-chart-area text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Ekonomi Pembangunan</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Kajian ekonomi makro, mikro, dan pembangunan nasional.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-map-location-dot text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Perencanaan Wilayah & Kota</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Tata ruang, pengembangan kawasan agropolitan & ekowisata.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-train-subway text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Ekonomi Transportasi</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Kelayakan transportasi massal (Trans Jogja, pelabuhan).</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-store text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Kajian UMKM & Pasar</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Revitalisasi pasar tradisional dan strategi kompetisi UMKM.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-hands-holding-circle text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Pemberdayaan Masyarakat</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Pendampingan Ipteks untuk kemandirian ekonomi pedesaan.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-file-contract text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Kebijakan Ekonomi Daerah</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Penyusunan naskah akademik, evaluasi pajak, dan RPJMD.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-white/5 backdrop-blur-sm p-4 sm:p-5 rounded-xl border border-white/10 hover:border-ocean-sand hover:bg-white/10 transition-all group shadow-lg">
+                            <div class="mt-0.5 text-ocean-light group-hover:scale-110 group-hover:text-ocean-sand transition-all"><i class="fa-solid fa-umbrella-beach text-xl sm:text-2xl"></i></div>
+                            <div>
+                                <h4 class="text-sm font-bold text-white mb-1">Ekonomi Pariwisata & Kreatif</h4>
+                                <p class="text-[11px] sm:text-xs text-ocean-cyan opacity-80 leading-relaxed">Pengembangan desa wisata dan nilai tambah ekonomi kreatif.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 sm:gap-4 bg-gradient-to-r from-ocean-sand/10 to-transparent p-4 sm:p-5 rounded-xl border border-ocean-sand/30 hover:border-ocean-sand transition-all group justify-center text-center">
+                            <p class="text-xs sm:text-sm font-bold text-ocean-sand my-auto italic tracking-wide">Dan berbagai analisis kelayakan investasi lainnya.</p>
+                        </div>
+                    </div>
+                </div>
 
-                    <!-- Card 3 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group">
-                        <i class="fa-solid fa-laptop-code text-4xl text-urban-blueLight mb-6 group-hover:scale-110 transition-transform" aria-hidden="true"></i>
-                        <h4 class="text-xl font-bold mb-3">Transformasi Bisnis Digital</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Membimbing akselerasi digital industri mikro melalui lokakarya <em>digital branding</em>, penetrasi <em>marketplace</em>, literasi e-commerce, hingga adopsi sistem transaksi digital (QRIS).</p>
-                    </article>
+            </div>
+        </div>
+    </section>
 
-                    <!-- Card 4 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group">
-                        <i class="fa-solid fa-people-group text-4xl text-urban-blueLight mb-6 group-hover:scale-110 transition-transform" aria-hidden="true"></i>
-                        <h4 class="text-xl font-bold mb-3">Manajemen SDM Organisasi</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Mengkaji kinerja dan budaya organisasi, menyusun indikator kompetensi, menakar sistem insentif kerja, dan merumuskan langkah perbaikan efisiensi sumber daya manusia.</p>
-                    </article>
+    <!-- 
+    ======================================================================
+    TUTORIAL: SECTION PENGALAMAN ORGANISASI
+    ======================================================================
+    -->
+    <section id="pengalaman" class="py-20 md:py-32 bg-white relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal">
+            <div class="text-center mb-12 sm:mb-16">
+                <div class="accent-line mx-auto"></div>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-ocean-darkest">Pengalaman Organisasi & Kepemimpinan</h2>
+                <p class="mt-4 text-ocean-textMuted font-sans text-sm sm:text-base max-w-2xl mx-auto">Menduduki berbagai posisi strategis di lingkungan kampus Universitas Janabadra maupun dalam tim perumusan kebijakan pemerintah daerah.</p>
+            </div>
 
+            <!-- Banner Utama (Jabatan Saat Ini) -->
+            <!-- Jika jabatan berganti, edit teks di dalam banner ini -->
+            <div class="mb-8 sm:mb-12 bg-gradient-to-r from-ocean-darkest to-ocean-dark rounded-2xl p-6 sm:p-8 md:p-12 shadow-[0_20px_40px_rgba(17,42,70,0.15)] relative overflow-hidden flex flex-col md:flex-row items-center md:items-start gap-5 sm:gap-6 lg:gap-10 border border-ocean-light/20 group transition-all duration-500 hover:scale-[1.01]">
+                <div class="absolute top-0 right-0 w-48 sm:w-64 h-48 sm:h-64 bg-ocean-light/10 rounded-full blur-3xl pointer-events-none transition-transform duration-700 group-hover:scale-110"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 sm:w-48 h-32 sm:h-48 bg-ocean-sand/10 rounded-full blur-2xl pointer-events-none"></div>
+
+                <div class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 bg-white/10 backdrop-blur-md rounded-full flex-shrink-0 flex items-center justify-center text-ocean-sand border border-ocean-sand/50 shadow-[0_0_20px_rgba(229,192,123,0.3)] z-10 group-hover:scale-105 group-hover:rotate-6 transition-all duration-500">
+                    <i class="fa-solid fa-user-tie text-2xl sm:text-3xl md:text-4xl"></i>
+                </div>
+                
+                <div class="text-center md:text-left z-10 flex-1">
+                    <span class="inline-block px-3 sm:px-4 py-1 sm:py-1.5 bg-ocean-sand text-ocean-darkest text-[9px] sm:text-[10px] font-bold uppercase tracking-widest rounded-full mb-3 sm:mb-4 shadow-sm border border-ocean-sand">Jabatan Saat Ini</span>
+                    <h3 class="text-xl sm:text-2xl md:text-4xl font-serif font-bold text-white mb-2 leading-tight">Wakil Dekan I Bidang Akademik</h3>
+                    <h4 class="text-sm sm:text-base md:text-lg text-ocean-light font-medium mb-3 sm:mb-4">Fakultas Ekonomi dan Bisnis, Universitas Janabadra</h4>
+                    <p class="text-xs sm:text-sm md:text-base text-ocean-cyan/90 leading-relaxed max-w-4xl font-sans font-light">
+                        Mengemban tanggung jawab strategis dalam pengelolaan regulasi pendidikan, peningkatan mutu standar akademik, serta pengembangan cetak biru kurikulum yang responsif terhadap dinamika kebutuhan industri dan dunia kerja masa depan.
+                    </p>
                 </div>
             </div>
-        </section>
 
-        <!-- PORTFOLIO / EXPERIENCE SECTION -->
-        <section id="portfolio" class="py-24 relative z-10 grid-bg">
-            <div class="max-w-7xl mx-auto px-6">
+            <!-- Daftar Riwayat Jabatan Sebelumnya -->
+            <!-- Duplikasi elemen div class="ocean-card..." jika ingin menambahkan riwayat baru -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 font-sans">
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-main">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-main mb-3 sm:mb-4"><i class="fa-solid fa-sitemap text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Ketua LP3M</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Universitas Janabadra</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2021 - 2025</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-sand">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-sand mb-3 sm:mb-4"><i class="fa-solid fa-landmark text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Pengurus Dewan Balitbang</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Pemerintah Provinsi DIY</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2020 - 2023</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-teal">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-teal mb-3 sm:mb-4"><i class="fa-solid fa-building-flag text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Ketua Jurusan Ekonomi Pembangunan</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Universitas Janabadra</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2005 - 2013</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-darkest">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-darkest mb-3 sm:mb-4"><i class="fa-solid fa-lightbulb text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Ketua Pusat Studi Kewirausahaan</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Universitas Janabadra</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2014 - 2016</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-main">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-main mb-3 sm:mb-4"><i class="fa-solid fa-scale-balanced text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Wakil Dosen Senat</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Universitas Janabadra</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2010 - 2014</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-sand">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-sand mb-3 sm:mb-4"><i class="fa-solid fa-newspaper text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Pimpinan Redaksi Jurnal Pengabdian</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Jurnal ADARMA</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2014 - 2018</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-teal">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-teal mb-3 sm:mb-4"><i class="fa-solid fa-clipboard-check text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Tim Monev Penjaminan Mutu</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Fakultas Ekonomi UJB</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2013 - 2017</span>
+                </div>
+                <!-- Spil Card -->
+                <div class="ocean-card p-5 sm:p-6 rounded-xl flex flex-col items-center text-center border-t-4 border-t-ocean-darkest">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-ocean-surf rounded-full flex items-center justify-center text-ocean-darkest mb-3 sm:mb-4"><i class="fa-solid fa-magnifying-glass-chart text-lg sm:text-xl"></i></div>
+                    <h3 class="text-xs sm:text-sm font-bold text-ocean-textMain mb-1">Reviewer Riset & Pengabdian</h3>
+                    <p class="text-[11px] sm:text-xs text-ocean-textMuted mb-2">Universitas Janabadra</p>
+                    <span class="text-[9px] sm:text-[10px] font-bold text-ocean-dark mt-auto bg-ocean-surf px-3 py-1 rounded-full border border-ocean-cyan/30">2013 - 2017</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    TUTORIAL: SECTION PROYEK & KONSULTANSI (DENGAN FILTER JS)
+    ======================================================================
+    -->
+    <section id="proyek" class="py-20 md:py-32 bg-ocean-surf relative z-20 section-pattern border-y border-ocean-light/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-8 sm:mb-10 gap-4 sm:gap-6">
+                <div>
+                    <div class="accent-line"></div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-ocean-darkest">Pengalaman Proyek & Konsultansi</h2>
+                    <p class="mt-3 sm:mt-4 text-ocean-textMuted font-sans text-sm sm:text-base max-w-xl">Berpengalaman panjang sebagai <strong class="text-ocean-main">Tenaga Ahli</strong> dan <strong class="text-ocean-main">Team Leader</strong> pada berbagai proyek strategis dan perumusan kebijakan dari tahun 2005 hingga 2023.</p>
+                </div>
+            </div>
+
+            <!-- 
+            Tombol Filter: Atribut "data-filter" harus cocok dengan atribut 
+            "data-category" pada masing-masing card proyek di bawah. 
+            -->
+            <div class="flex flex-wrap gap-2 mb-8 sm:mb-10 font-sans">
+                <button class="filter-btn active px-4 sm:px-5 py-1.5 sm:py-2 border border-ocean-light rounded-full text-[11px] sm:text-xs font-semibold text-ocean-dark hover:border-ocean-dark transition-all" data-filter="all">Semua Kategori</button>
+                <button class="filter-btn px-4 sm:px-5 py-1.5 sm:py-2 border border-ocean-light rounded-full text-[11px] sm:text-xs font-semibold text-ocean-dark hover:border-ocean-dark transition-all" data-filter="transportasi">Transportasi & Wilayah</button>
+                <button class="filter-btn px-4 sm:px-5 py-1.5 sm:py-2 border border-ocean-light rounded-full text-[11px] sm:text-xs font-semibold text-ocean-dark hover:border-ocean-dark transition-all" data-filter="pemerintah">Proyek Pemerintah</button>
+                <button class="filter-btn px-4 sm:px-5 py-1.5 sm:py-2 border border-ocean-light rounded-full text-[11px] sm:text-xs font-semibold text-ocean-dark hover:border-ocean-dark transition-all" data-filter="pasar">Pasar & UMKM</button>
+            </div>
+
+            <!-- Daftar Card Proyek -->
+            <!-- Jika menambah proyek baru, pastikan memberi atribut 'data-category' yang tepat agar filter JS tetap jalan -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 font-sans" id="project-grid">
                 
-                <div class="flex flex-col lg:flex-row justify-between items-end mb-16 reveal">
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-main" data-category="transportasi wilayah pemerintah">
                     <div>
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                            <h2 class="font-sans text-xs font-bold tracking-[0.2em] text-urban-blueLight uppercase">Catatan Historis Akademik</h2>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2022</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
                         </div>
-                        <h3 class="text-4xl md:text-5xl font-black text-urban-dark tracking-tight">Peran Akademik Strategis</h3>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Review Rencana Induk Transportasi DIY</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Dinas Perhubungan Prov. DIY</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> D.I Yogyakarta</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Tenaga Ahli Ekonomi</p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="flex flex-col lg:flex-row gap-12">
-                    
-                    <!-- Career Timeline (Left) -->
-                    <div class="w-full lg:w-1/2 reveal">
-                        <div class="relative border-l-2 border-urban-silver ml-3 md:ml-4 space-y-10">
-                            
-                            <!-- Role 1 -->
-                            <div class="relative pl-8 group">
-                                <div class="absolute w-4 h-4 bg-urban-blueLight rounded-full -left-[9px] top-1 shadow-[0_0_0_4px_#f8fafc] group-hover:scale-125 transition-transform"></div>
-                                <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
-                                    <h4 class="text-xl font-bold text-urban-dark">Wakil Dekan I Bidang Akademik FEB</h4>
-                                    <span class="text-xs font-bold text-urban-blueLight bg-urban-blueLight/10 px-3 py-1 rounded mt-2 md:mt-0 uppercase tracking-wider">Peran Manajerial</span>
-                                </div>
-                                <h5 class="text-sm font-semibold text-urban-gray mb-3">Universitas Janabadra</h5>
-                                <p class="text-sm text-urban-gray leading-relaxed">
-                                    Memegang tongkat estafet kebijakan mutu pendidikan di Fakultas Ekonomi dan Bisnis. Merancang, mengeksekusi, dan mengevaluasi cetak biru kurikulum yang responsif terhadap serapan dunia kerja masa depan.
-                                </p>
-                            </div>
-
-                            <!-- Role 2 -->
-                            <div class="relative pl-8 group">
-                                <div class="absolute w-4 h-4 bg-urban-silver rounded-full -left-[9px] top-1 shadow-[0_0_0_4px_#f8fafc] group-hover:bg-urban-blueLight transition-colors"></div>
-                                <div class="flex flex-col md:flex-row md:justify-between md:items-baseline mb-1">
-                                    <h4 class="text-xl font-bold text-urban-dark">Dosen Program S1 & Pascasarjana</h4>
-                                    <span class="text-xs font-bold text-urban-gray bg-urban-silver/50 px-3 py-1 rounded mt-2 md:mt-0 uppercase tracking-wider">Pengajar Utama</span>
-                                </div>
-                                <h5 class="text-sm font-semibold text-urban-gray mb-3">Program Studi Ekonomi Pembangunan & Magister Manajemen</h5>
-                                <p class="text-sm text-urban-gray leading-relaxed">
-                                    Mentransfer keilmuan mendalam kepada ratusan mahasiswa setiap semesternya. Menjadi mentor riset penulisan skripsi hingga tesis, sekaligus aktif membudayakan tradisi penelitian akademik berlevel nasional.
-                                </p>
-                            </div>
-
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-teal" data-category="transportasi pemerintah">
+                    <div>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2022</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Review Rencana Induk Perkeretaapian & Naskah Akademik</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Dishub Prov. Sumatera Utara</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> Sumatera Utara</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Tenaga Ahli Ekonomi</p>
                         </div>
                     </div>
-
-                    <!-- Portfolio Gallery (Right - SVG ANIMATIONS) -->
-                    <div class="w-full lg:w-1/2 flex flex-col gap-6">
-                        
-                        <!-- Publication/Project Item 1 -->
-                        <div class="reveal">
-                            <div class="glass-card p-6 rounded-xl h-64 w-full flex items-center justify-center relative overflow-hidden bg-urban-darker/80 border border-urban-blueLight/20 group">
-                                <div class="absolute inset-0 bg-gradient-to-t from-urban-blueLight/10 to-transparent"></div>
-                                
-                                <!-- SVG Chart Animation (Blue Ocean Strategy) -->
-                                <svg class="w-32 h-32 text-cyan-400 drop-shadow-[0_0_12px_rgba(34,211,238,0.5)] anim-float" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18" class="text-urban-gray"/>
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 14l4-4 4 4 6-6" class="anim-draw text-cyan-300" />
-                                    <circle cx="7" cy="14" r="1.5" class="animate-pulse fill-cyan-300" />
-                                    <circle cx="11" cy="10" r="1.5" class="animate-pulse fill-cyan-300" style="animation-delay: 0.5s;" />
-                                    <circle cx="15" cy="14" r="1.5" class="animate-pulse fill-cyan-300" style="animation-delay: 1s;" />
-                                    <circle cx="21" cy="8" r="1.5" class="animate-pulse fill-cyan-300" style="animation-delay: 1.5s;" />
-                                </svg>
-
-                                <div class="absolute bottom-4 left-4 bg-urban-dark/95 backdrop-blur px-4 py-2 rounded shadow-sm border-l-4 border-l-cyan-400 z-10 pointer-events-none">
-                                    <h4 class="font-bold text-sm text-white">Riset Kebijakan Universitas</h4>
-                                    <p class="text-xs text-cyan-300 font-semibold">Tesis Strategi Blue Ocean bagi Sentra UKM</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Publication/Project Items 2 & 3 -->
-                        <div class="grid grid-cols-2 gap-6">
-                            <div class="reveal" style="transition-delay: 100ms;">
-                                <div class="glass-card p-4 rounded-xl h-48 w-full flex items-center justify-center relative overflow-hidden bg-urban-darker/80 border border-urban-blueLight/20">
-                                    <!-- SVG Certificate/Halal Animation -->
-                                    <svg class="w-20 h-20 text-emerald-400 anim-float drop-shadow-[0_0_10px_rgba(52,211,153,0.5)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" class="anim-draw" />
-                                    </svg>
-                                    
-                                    <div class="absolute bottom-3 left-3 right-3 bg-urban-dark/95 backdrop-blur px-3 py-1.5 rounded shadow-sm border-l-2 border-l-emerald-400 z-10 pointer-events-none">
-                                        <h4 class="font-bold text-[11px] text-white truncate">Paper / Jurnal</h4>
-                                        <p class="text-[9px] text-emerald-300 font-semibold truncate">Analisis Kinerja Organisasi</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="reveal" style="transition-delay: 200ms;">
-                                <div class="glass-card p-4 rounded-xl h-48 w-full flex items-center justify-center relative overflow-hidden bg-urban-darker/80 border border-urban-blueLight/20">
-                                    <!-- SVG Academic Animation -->
-                                    <svg class="w-20 h-20 text-blue-400 anim-float-delayed drop-shadow-[0_0_10px_rgba(96,165,250,0.5)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" class="anim-draw" />
-                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14v7" class="animate-pulse text-cyan-300" stroke-width="2" />
-                                    </svg>
-                                    
-                                    <div class="absolute bottom-3 left-3 right-3 bg-urban-dark/95 backdrop-blur px-3 py-1.5 rounded shadow-sm border-l-2 border-l-blue-400 z-10 pointer-events-none">
-                                        <h4 class="font-bold text-[11px] text-white truncate">Program Kreativitas Mahasiswa</h4>
-                                        <p class="text-[9px] text-blue-300 font-semibold truncate">Hibah Bimbingan Dikti</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                    </div>
-
                 </div>
+
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-dark" data-category="pasar pemerintah">
+                    <div>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2020</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Kajian Potensi Pasar Rakyat di Kabupaten Bantul</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Dinas Perdagangan Kab. Bantul</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> Kabupaten Bantul</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Team Leader</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-main" data-category="transportasi wilayah pemerintah">
+                    <div>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2017</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Masterplan Pengembangan Transportasi Terpadu Kota Manado</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Bappelitbangda Kota Manado</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> Kota Manado</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Tenaga Ahli Ekonomi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-teal" data-category="wilayah transportasi pemerintah">
+                    <div>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2014</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Feasibility Study Pengembangan Area Parkir Terintegrasi</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Dishubkominfo Prov. DIY</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> Kota Yogyakarta</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Tenaga Ahli Ekonomi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spil Proyek -->
+                <div class="ocean-card rounded-xl p-5 sm:p-6 flex flex-col justify-between project-item border-t-0 border-l-4 border-l-ocean-dark" data-category="wilayah pemerintah">
+                    <div>
+                        <div class="flex justify-between items-start mb-3 sm:mb-4">
+                            <span class="px-2 sm:px-3 py-1 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold rounded-sm uppercase border border-ocean-main/20">2007</span>
+                            <span class="text-ocean-sand text-xs sm:text-sm"><i class="fa-solid fa-briefcase"></i></span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-ocean-darkest mb-2 sm:mb-3 line-clamp-2">Socio Economic Survey for Regional Water Supply</h3>
+                        <div class="text-[11px] sm:text-xs text-ocean-textMuted space-y-1.5 sm:space-y-2 mb-4 font-medium">
+                            <p class="flex items-center gap-2"><i class="fa-regular fa-building text-ocean-teal w-4 text-center"></i> Japan Intl. Corporation Agency (JICA)</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-ocean-teal w-4 text-center"></i> Greater Yogyakarta</p>
+                            <p class="flex items-center gap-2"><i class="fa-solid fa-user-tag text-ocean-sand w-4 text-center"></i> Tenaga Ahli Ekonomi</p>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-        </section>
-
-        <!-- BUKU & HAKI SECTION -->
-        <section id="karya" class="py-24 relative z-10 bg-urban-dark text-white library-bg border-t border-white/5">
-            <div class="profile-overlay opacity-95"></div>
-            <div class="max-w-7xl mx-auto px-6 relative z-10 reveal">
-                
-                <div class="text-center mb-16">
-                    <div class="flex items-center justify-center gap-3 mb-4">
-                        <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                        <h2 class="font-sans text-xs font-bold tracking-[0.2em] text-urban-blueLight uppercase">Peninggalan Akademik</h2>
-                        <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                    </div>
-                    <h3 class="text-4xl md:text-5xl font-black mb-4 tracking-tight">Publikasi Buku & Hak Kekayaan Intelektual</h3>
-                    <p class="text-urban-silver max-w-2xl mx-auto text-sm leading-relaxed">Komitmen penciptaan literatur ilmu pengetahuan yang ditujukan untuk melengkapi rak referensi mahasiswa, peneliti ekonomi, dan perumus kebijakan di Indonesia.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <!-- Book 1 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group text-center">
-                        <div class="w-16 h-16 mx-auto bg-urban-blueLight/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-book text-2xl text-urban-blueLight" aria-hidden="true"></i>
-                        </div>
-                        <span class="text-[10px] font-bold text-urban-blueLight uppercase tracking-widest mb-2 block">Karya Literatur Buku (2022)</span>
-                        <h4 class="text-lg font-bold mb-3">Pengantar Ekonomi Makro</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Literatur wajib yang mengurai pondasi dan analisis fenomena ekonomi makro. Buku ini dirancang secara sistematis bagi civitas academica dan peminat studi ekonomi moneter.</p>
-                    </article>
-
-                    <!-- Book 2 -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group text-center">
-                        <div class="w-16 h-16 mx-auto bg-urban-blueLight/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-book-open text-2xl text-urban-blueLight" aria-hidden="true"></i>
-                        </div>
-                        <span class="text-[10px] font-bold text-urban-blueLight uppercase tracking-widest mb-2 block">Karya Literatur Buku (2022)</span>
-                        <h4 class="text-lg font-bold mb-3">Ekonomi Koperasi & UMKM</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Panduan komprehensif mengupas tuntas eksistensi soko guru perekonomian. Buku ini mengulas strategi holistik penguatan jejaring koperasi dan UMKM lokal.</p>
-                    </article>
-
-                    <!-- HAKI -->
-                    <article class="dark-glass p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 border-t-4 border-t-transparent hover:border-t-urban-blueLight group text-center">
-                        <div class="w-16 h-16 mx-auto bg-urban-blueLight/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                            <i class="fa-solid fa-microchip text-2xl text-urban-blueLight" aria-hidden="true"></i>
-                        </div>
-                        <span class="text-[10px] font-bold text-urban-blueLight uppercase tracking-widest mb-2 block">Hak Kekayaan Intelektual (2023)</span>
-                        <h4 class="text-lg font-bold mb-3">Sistem Irigasi Cerdas Berbasis IoT</h4>
-                        <p class="text-sm text-urban-silver/80 leading-relaxed">Penciptaan <em>prototype</em> instrumen irigasi terotomatisasi dengan teknologi <em>Internet of Things</em> (IoT). Hak Cipta yang ditujukan untuk meningkatkan rasio efisiensi produktivitas sektor agrikultur.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section id="contact" class="py-24 relative z-10 academic-bg">
-            <div class="profile-overlay opacity-95"></div>
             
-            <div class="max-w-6xl mx-auto px-6 reveal relative z-10">
-                <div class="dark-glass rounded-2xl p-8 md:p-16 shadow-2xl border border-white/10 overflow-hidden relative">
-                    
-                    <!-- Background Abstract -->
-                    <div class="absolute -right-20 -top-20 w-64 h-64 bg-urban-blueLight/20 rounded-full blur-[80px]"></div>
+            <div class="mt-8 text-center bg-white p-3 sm:p-4 rounded-xl border border-ocean-light/50 shadow-sm">
+                <p class="text-[10px] sm:text-xs text-ocean-dark font-medium"><i class="fa-solid fa-circle-info text-ocean-teal mr-1"></i> Menampilkan representasi dari puluhan proyek kelayakan investasi, tata ruang, dan kebijakan ekonomi (2005 - 2023).</p>
+            </div>
+        </div>
+    </section>
 
-                    <div class="flex flex-col lg:flex-row gap-16 relative z-10">
-                        
-                        <div class="w-full lg:w-5/12">
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="h-[2px] w-8 bg-urban-blueLight"></div>
-                                <h2 class="font-sans text-xs font-bold tracking-[0.2em] text-urban-blueLight uppercase">Informasi Kontak</h2>
+    <!-- 
+    ======================================================================
+    TUTORIAL: PENGABDIAN MASYARAKAT
+    ======================================================================
+    -->
+    <section class="py-20 md:py-32 bg-gradient-to-br from-ocean-darkest via-[#153456] to-ocean-dark text-white relative z-20">
+        <svg class="absolute left-0 top-0 w-full h-full opacity-10 pointer-events-none text-ocean-sand" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <path class="goresan-salju" d="M0,0 C30,20 70,20 100,50 L100,0 Z" fill="currentColor"/>
+        </svg>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal relative z-10">
+            <div class="text-center mb-12 sm:mb-16">
+                <div class="accent-line mx-auto"></div>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-white">Pengabdian Kepada Masyarakat</h2>
+                <p class="mt-3 sm:mt-4 text-ocean-surf font-sans text-sm sm:text-base max-w-2xl mx-auto opacity-90">Dedikasi dan implementasi keilmuan secara langsung untuk mengedukasi serta meningkatkan kemandirian ekonomi masyarakat dan UMKM lokal.</p>
+            </div>
+
+            <!-- Duplikasi div <div class="bg-white/5..." jika ingin menambah program -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 font-sans">
+                <!-- Atriði 1 -->
+                <div class="bg-white/5 backdrop-blur-md p-5 sm:p-6 md:p-8 rounded-2xl border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-6 hover:bg-white/10 hover:border-ocean-sand/50 transition-all shadow-lg group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-ocean-main to-ocean-light rounded-xl flex-shrink-0 flex items-center justify-center text-white border border-white/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-hand-holding-dollar text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-1 group-hover:text-ocean-sand transition-colors">IbM Koperasi Simpan Pinjam</h3>
+                        <p class="text-[11px] sm:text-xs text-ocean-light mb-2 sm:mb-3 font-medium"><i class="fa-solid fa-map-pin text-ocean-sand mr-1"></i> Sorosutan, Yogyakarta (2012)</p>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light">Pemberdayaan Koperasi Simpan Pinjam (Didanai DIKTI) guna memperkuat manajemen keuangan dan tata kelola kelembagaan di Sorosutan.</p>
+                    </div>
+                </div>
+                <!-- Atriði 2 -->
+                <div class="bg-white/5 backdrop-blur-md p-5 sm:p-6 md:p-8 rounded-2xl border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-6 hover:bg-white/10 hover:border-ocean-sand/50 transition-all shadow-lg group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-ocean-sand to-yellow-600 rounded-xl flex-shrink-0 flex items-center justify-center text-white border border-white/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-hammer text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-1 group-hover:text-ocean-sand transition-colors">IbM Usaha Kerajinan Kayu</h3>
+                        <p class="text-[11px] sm:text-xs text-ocean-light mb-2 sm:mb-3 font-medium"><i class="fa-solid fa-map-pin text-ocean-sand mr-1"></i> Desa Putat Patuk, Gunungkidul (2013)</p>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light">Bimbingan strategis bagi perajin kayu lokal (Didanai DIKTI) terkait efisiensi produksi dan strategi peningkatan daya saing.</p>
+                    </div>
+                </div>
+                <!-- Atriði 3 -->
+                <div class="bg-white/5 backdrop-blur-md p-5 sm:p-6 md:p-8 rounded-2xl border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-6 hover:bg-white/10 hover:border-ocean-sand/50 transition-all shadow-lg group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-ocean-teal to-ocean-main rounded-xl flex-shrink-0 flex items-center justify-center text-white border border-white/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-map-marked-alt text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-1 group-hover:text-ocean-sand transition-colors">Ipteks bagi Wilayah (IbW)</h3>
+                        <p class="text-[11px] sm:text-xs text-ocean-light mb-2 sm:mb-3 font-medium"><i class="fa-solid fa-map-pin text-ocean-sand mr-1"></i> Kec. Patuk, Gunungkidul (2012-2014)</p>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light">Program pengembangan wilayah (Didanai DIKTI) difokuskan pada pemetaan dan optimalisasi potensi ekonomi holistik skala kecamatan.</p>
+                    </div>
+                </div>
+                <!-- Atriði 4 -->
+                <div class="bg-white/5 backdrop-blur-md p-5 sm:p-6 md:p-8 rounded-2xl border border-white/10 flex flex-col sm:flex-row gap-4 sm:gap-6 hover:bg-white/10 hover:border-ocean-sand/50 transition-all shadow-lg group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-ocean-dark to-ocean-darkest rounded-xl flex-shrink-0 flex items-center justify-center text-white border border-white/20 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-people-carry-box text-lg sm:text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-1 group-hover:text-ocean-sand transition-colors">IbW Desa Beji & Ngoro-oro</h3>
+                        <p class="text-[11px] sm:text-xs text-ocean-light mb-2 sm:mb-3 font-medium"><i class="fa-solid fa-map-pin text-ocean-sand mr-1"></i> Kec. Patuk, Gunungkidul (2015-2017)</p>
+                        <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light">Sinergi pengembangan desa binaan berkelanjutan (Didanai DIKTI) untuk menggerakkan sektor pariwisata alam dan ekonomi kreatif masyarakat.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center border-t border-white/10 pt-5 sm:pt-6">
+                <p class="text-[10px] sm:text-xs text-ocean-surf opacity-80 font-sans italic font-light">* Serta program pengembangan desa wisata Gamplong (LPPM UNS) dan inisiasi Blue Economy berbasis IoT di Kulon Progo (Kemendikbudristek 2022-2025).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+    ======================================================================
+    TUTORIAL: SECTION KARYA ILMIAH & BUKU
+    ======================================================================
+    -->
+    <section id="karya" class="py-20 md:py-32 bg-white relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 reveal">
+            <div class="accent-line"></div>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-ocean-darkest mb-8 sm:mb-12">Karya Akademik & Publikasi Ilmiah</h2>
+
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12 font-sans">
+                <!-- Vinstri dálkur: Bækur og málstofur (Buku & Seminar) -->
+                <div class="w-full lg:w-4/12 space-y-8 sm:space-y-12">
+                    <!-- Bækur (Buku) -->
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-bold text-ocean-textMain mb-4 sm:mb-6 flex items-center gap-2"><i class="fa-solid fa-book text-ocean-main"></i> Karya Buku</h3>
+                        <div class="space-y-3 sm:space-y-4">
+                            <!-- Duplikat block ini untuk menambah buku baru -->
+                            <div class="bg-ocean-surf p-4 sm:p-5 rounded-xl border border-ocean-light/50 shadow-sm hover:border-ocean-sand transition-colors">
+                                <h4 class="font-bold text-sm sm:text-base text-ocean-darkest mb-1">Ekonomi Koperasi dan UMKM</h4>
+                                <p class="text-[10px] sm:text-xs font-semibold text-ocean-teal mb-2">Tahun: 2022 | Penerbit: Eureka Media Aksara</p>
+                                <p class="text-[11px] sm:text-xs text-ocean-textMuted leading-relaxed">Buku referensi komprehensif terkait strategi pemberdayaan dan kebijakan eksistensi koperasi serta UMKM di Indonesia.</p>
                             </div>
-                            <h3 class="text-4xl md:text-5xl font-black text-white mb-6">Hubungi Dr. Erni Ummi Hasanah</h3>
-                            <p class="text-sm text-urban-silver/80 font-light leading-relaxed mb-10">
-                                Saya senantiasa terbuka untuk peluang kolaborasi penelitian, program pengabdian masyarakat, hingga diundang menjadi narasumber/konsultan ahli pengembangan UMKM dan ekonomi pembangunan daerah.
-                            </p>
-                            
-                            <div class="space-y-6 font-sans">
-                                <div class="flex items-center gap-4 group cursor-default">
-                                    <div class="w-12 h-12 rounded bg-urban-blueLight/10 flex items-center justify-center text-urban-blueLight border border-urban-blueLight/30 group-hover:bg-urban-blueLight group-hover:text-white transition-colors">
-                                        <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-[10px] font-bold tracking-widest uppercase text-urban-gray">Afiliasi Universitas</h4>
-                                        <p class="text-sm font-medium text-white">Universitas Janabadra (UJB)</p>
-                                    </div>
-                                </div>
-
-                                <div class="flex items-center gap-4 group cursor-default">
-                                    <div class="w-12 h-12 rounded bg-urban-blueLight/10 flex items-center justify-center text-urban-blueLight border border-urban-blueLight/30 group-hover:bg-urban-blueLight group-hover:text-white transition-colors">
-                                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                                    </div>
-                                    <div>
-                                        <h4 class="text-[10px] font-bold tracking-widest uppercase text-urban-gray">Lokasi Perguruan Tinggi</h4>
-                                        <p class="text-sm font-medium text-white">Universitas Janabadra, Pingit, Yogyakarta</p>
-                                    </div>
-                                </div>
+                            <div class="bg-ocean-surf p-4 sm:p-5 rounded-xl border border-ocean-light/50 shadow-sm hover:border-ocean-sand transition-colors">
+                                <h4 class="font-bold text-sm sm:text-base text-ocean-darkest mb-1">Pengantar Ilmu Ekonomi Makro</h4>
+                                <p class="text-[10px] sm:text-xs font-semibold text-ocean-teal mb-2">Tahun: 2012 | Penerbit: CAPS</p>
+                                <p class="text-[11px] sm:text-xs text-ocean-textMuted leading-relaxed">Buku teks akademik yang mendasari analisis fundamental ekonomi agregat, kebijakan moneter-fiskal, bagi mahasiswa dan praktisi.</p>
                             </div>
                         </div>
+                    </div>
 
-                        <!-- Contact Form -->
-                        <div class="w-full lg:w-7/12">
-                            <form class="space-y-6 bg-white/5 p-8 rounded-xl border border-white/10" onsubmit="sendEmail(event)">
-                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                    <div>
-                                        <label for="senderName" class="block text-[10px] font-bold text-urban-gray uppercase tracking-widest mb-2">Nama Lengkap</label>
-                                        <input type="text" id="senderName" name="senderName" class="corp-input" placeholder="Masukkan Nama Anda" required>
-                                    </div>
-                                    <div>
-                                        <label for="senderEmail" class="block text-[10px] font-bold text-urban-gray uppercase tracking-widest mb-2">Alamat Email Anda</label>
-                                        <input type="email" id="senderEmail" name="senderEmail" class="corp-input" placeholder="contoh@email.com" required>
-                                    </div>
+                    <!-- Málstofa (Seminar) -->
+                    <div>
+                        <h3 class="text-lg sm:text-xl font-bold text-ocean-textMain mb-4 sm:mb-6 flex items-center gap-2"><i class="fa-solid fa-microphone-lines text-ocean-sand"></i> Pemakalah Seminar</h3>
+                        <div class="bg-gradient-to-br from-ocean-darkest to-ocean-main text-white p-5 sm:p-6 rounded-2xl relative overflow-hidden shadow-lg border border-ocean-light/20">
+                            <div class="absolute -right-4 -bottom-4 opacity-10 text-ocean-sand text-6xl sm:text-7xl"><i class="fa-solid fa-bullhorn"></i></div>
+                            <div class="relative z-10 space-y-4 sm:space-y-5">
+                                <div class="border-b border-white/10 pb-2 sm:pb-3">
+                                    <p class="text-[9px] sm:text-[10px] font-bold text-ocean-sand uppercase tracking-widest mb-1">Visiting Lecture (2019)</p>
+                                    <p class="text-xs sm:text-sm font-medium leading-snug">Consumer Behaviour Rational Consumer Shiftings <span class="text-ocean-light text-[10px] sm:text-xs block font-normal mt-0.5">(UNS at Univ. Siliwangi)</span></p>
+                                </div>
+                                <div class="border-b border-white/10 pb-2 sm:pb-3">
+                                    <p class="text-[9px] sm:text-[10px] font-bold text-ocean-sand uppercase tracking-widest mb-1">Intl. Forum IFBE (2019)</p>
+                                    <p class="text-xs sm:text-sm font-medium leading-snug">Valuation of Bedah Menoreh Rural Tourism <span class="text-ocean-light text-[10px] sm:text-xs block font-normal mt-0.5">(Banjarmasin)</span></p>
                                 </div>
                                 <div>
-                                    <label for="emailSubject" class="block text-[10px] font-bold text-urban-gray uppercase tracking-widest mb-2">Topik / Subjek Pesan</label>
-                                    <input type="text" id="emailSubject" name="emailSubject" class="corp-input" placeholder="Undangan Kolaborasi Riset / Pengabdian" required>
+                                    <p class="text-[9px] sm:text-[10px] font-bold text-ocean-sand uppercase tracking-widest mb-1">ICOBAME Conference (2018)</p>
+                                    <p class="text-xs sm:text-sm font-medium leading-snug">E-money Transaction Phenomenon towards Cashless Society <span class="text-ocean-light text-[10px] sm:text-xs block font-normal mt-0.5">(Yogyakarta)</span></p>
                                 </div>
-                                <div>
-                                    <label for="emailMessage" class="block text-[10px] font-bold text-urban-gray uppercase tracking-widest mb-2">Isi Pesan Detail</label>
-                                    <textarea id="emailMessage" name="emailMessage" rows="4" class="corp-input resize-none" placeholder="Deskripsikan dengan singkat tujuan diskusi Anda di sini..." required></textarea>
-                                </div>
-                                <div class="pt-2">
-                                    <button type="submit" class="btn-corporate w-full py-4 text-sm shadow-lg">
-                                        Kirim Pesan ke Email Utama <i class="fa-solid fa-paper-plane ml-2" aria-hidden="true"></i>
-                                    </button>
-                                </div>
-                            </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hægri dálkur: Tímarit (Kolom Kanan Jurnal) -->
+                <div class="w-full lg:w-8/12 mt-4 lg:mt-0">
+                    <h3 class="text-lg sm:text-xl font-bold text-ocean-textMain mb-4 sm:mb-6 flex items-center gap-2"><i class="fa-solid fa-file-lines text-ocean-teal"></i> Publikasi Ilmiah Pilihan</h3>
+
+                    <!-- Útgáfulisti (List Jurnal yang bisa di-scroll) -->
+                    <!-- Duplikasi blok .pub-item untuk menambah jurnal baru -->
+                    <div class="space-y-3 sm:space-y-4 max-h-[500px] sm:max-h-[680px] overflow-y-auto pr-1 sm:pr-2 custom-scrollbar" id="pub-list">
+                        
+                        <!-- Atriði 1 -->
+                        <div class="pub-item ocean-card p-4 sm:p-5 md:p-6 rounded-xl border-l-4 border-l-ocean-main">
+                            <h4 class="font-bold text-ocean-darkest text-sm md:text-base mb-2 sm:mb-3 leading-snug">Key determinant of visitors' environmentally responsible behavior at Mlarangan Asri Beach Kulon Progo Regency</h4>
+                            <div class="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 text-[10px] sm:text-[11px] md:text-xs text-ocean-textMuted mb-3 sm:mb-4 font-medium">
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-book-journal-whills text-ocean-teal mr-1"></i> E3S Web of Conferences</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-regular fa-calendar text-ocean-teal mr-1"></i> 2024</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-barcode text-ocean-teal mr-1"></i> Vol. 475</span>
+                            </div>
+                            <span class="inline-block border border-ocean-main/20 bg-ocean-main/10 text-ocean-darkest text-[9px] sm:text-[10px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase tracking-wider">Prosiding Internasional (Scopus)</span>
+                        </div>
+                        
+                        <!-- Atriði 2 -->
+                        <div class="pub-item ocean-card p-4 sm:p-5 md:p-6 rounded-xl border-l-4 border-l-ocean-sand">
+                            <h4 class="font-bold text-ocean-darkest text-sm md:text-base mb-2 sm:mb-3 leading-snug">Pengaruh Infrastruktur Ekonomi Dan Sosial Terhadap Produktivitas Ekonomi 13 Provinsi Di Indonesia Timur</h4>
+                            <div class="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 text-[10px] sm:text-[11px] md:text-xs text-ocean-textMuted mb-3 sm:mb-4 font-medium">
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-book-journal-whills text-ocean-teal mr-1"></i> Kepel Press</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-regular fa-calendar text-ocean-teal mr-1"></i> 2023</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-barcode text-ocean-teal mr-1"></i> ISBN: 978-602-356-505-4</span>
+                            </div>
+                            <span class="inline-block border border-slate-300 bg-slate-100 text-slate-700 text-[9px] sm:text-[10px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase tracking-wider">Buku/Chapter</span>
                         </div>
 
+                        <!-- Atriði 3 -->
+                        <div class="pub-item ocean-card p-4 sm:p-5 md:p-6 rounded-xl border-l-4 border-l-ocean-teal">
+                            <h4 class="font-bold text-ocean-darkest text-sm md:text-base mb-2 sm:mb-3 leading-snug">Program PHP2D Life Skills Berbasis Potensi Lokal Untuk Peningkatan Produktivitas Masyarakat di Desa Wonolelo</h4>
+                            <div class="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 text-[10px] sm:text-[11px] md:text-xs text-ocean-textMuted mb-3 sm:mb-4 font-medium">
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-book-journal-whills text-ocean-teal mr-1"></i> ADARMA</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-regular fa-calendar text-ocean-teal mr-1"></i> 2023</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-barcode text-ocean-teal mr-1"></i> ISSN: 2443-1303</span>
+                            </div>
+                            <span class="inline-block border border-green-200 bg-green-50 text-green-700 text-[9px] sm:text-[10px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase tracking-wider">Jurnal Pengabdian</span>
+                        </div>
+
+                        <!-- Atriði 4 -->
+                        <div class="pub-item ocean-card p-4 sm:p-5 md:p-6 rounded-xl border-l-4 border-l-ocean-darkest">
+                            <h4 class="font-bold text-ocean-darkest text-sm md:text-base mb-2 sm:mb-3 leading-snug">The Effect of Intervening Variable towards Twin Deficit in Indonesia: The Application of Path Analysis</h4>
+                            <div class="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 text-[10px] sm:text-[11px] md:text-xs text-ocean-textMuted mb-3 sm:mb-4 font-medium">
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-book-journal-whills text-ocean-teal mr-1"></i> Jurnal Ekonomi Malaysia</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-regular fa-calendar text-ocean-teal mr-1"></i> 2019</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-barcode text-ocean-teal mr-1"></i> Vol. 53 No. 2</span>
+                            </div>
+                            <span class="inline-block border border-purple-200 bg-purple-50 text-purple-700 text-[9px] sm:text-[10px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase tracking-wider">Jurnal Internasional</span>
+                        </div>
+
+                        <!-- Atriði 5 -->
+                        <div class="pub-item ocean-card p-4 sm:p-5 md:p-6 rounded-xl border-l-4 border-l-ocean-light">
+                            <h4 class="font-bold text-ocean-darkest text-sm md:text-base mb-2 sm:mb-3 leading-snug">Aplikasi Strategi Samudera Biru (Blue Ocean Strategy) Pengembangan UKM di Kabupaten Sleman DIY</h4>
+                            <div class="flex flex-wrap gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 text-[10px] sm:text-[11px] md:text-xs text-ocean-textMuted mb-3 sm:mb-4 font-medium">
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-book-journal-whills text-ocean-teal mr-1"></i> EFEKTIF, Jurnal Ekonomi dan Bisnis</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-regular fa-calendar text-ocean-teal mr-1"></i> 2017</span>
+                                <span class="bg-ocean-surf px-2 sm:px-2.5 py-1 rounded-sm border border-ocean-light/30"><i class="fa-solid fa-barcode text-ocean-teal mr-1"></i> Vol. 8 No. 2</span>
+                            </div>
+                            <span class="inline-block border border-blue-200 bg-blue-50 text-ocean-dark text-[9px] sm:text-[10px] font-bold px-2 sm:px-3 py-1 rounded-full uppercase tracking-wider">Jurnal Nasional (SINTA)</span>
+                        </div>
+
+                        <!-- Viðbótarupplýsingar -->
+                        <div class="p-4 sm:p-5 bg-ocean-surf border border-ocean-light/50 rounded-xl text-center text-[11px] sm:text-xs text-ocean-textMuted font-medium shadow-inner">
+                            *Daftar di atas adalah cuplikan representatif. Untuk riwayat publikasi selengkapnya, silakan kunjungi 
+                            <a href="https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id" target="_blank" class="text-ocean-dark font-bold hover:underline hover:text-ocean-main transition-colors">Google Scholar</a> atau 
+                            <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6023635" target="_blank" class="text-ocean-dark font-bold hover:underline hover:text-ocean-main transition-colors">Profil SINTA</a> beliau.
+                        </div>
                     </div>
                 </div>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <!-- FOOTER -->
-    <footer class="bg-urban-darker border-t border-white/5 py-10 text-center relative z-20">
-        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center">
+    <!-- 
+    ======================================================================
+    TUTORIAL: FOOTER & CALL TO ACTION (CTA)
+    ======================================================================
+    -->
+    <section class="py-20 md:py-24 bg-ocean-darkest relative overflow-hidden border-t border-ocean-light/10">
+        <!-- Óhlutbundinn bakgrunnur / Goresan -->
+        <div class="absolute inset-0 opacity-20">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <circle cx="20" cy="50" r="40" fill="#E5C07B" filter="blur(40px)" />
+                <circle cx="80" cy="80" r="30" fill="#4A90E2" filter="blur(40px)" />
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 text-center reveal">
+            <h2 class="text-2xl sm:text-3xl md:text-5xl font-serif font-bold text-white mb-4 sm:mb-6">Mulai Kolaborasi Akademik & Riset</h2>
+            <p class="text-ocean-surf font-sans text-xs sm:text-sm md:text-base mb-8 sm:mb-12 max-w-2xl mx-auto opacity-90 font-light px-4 sm:px-0">
+                Buka ruang diskusi untuk penelitian bersama, konsultansi perumusan kebijakan wilayah, pengabdian masyarakat, maupun keperluan akademik lainnya.
+            </p>
             
-            <a href="#" class="text-2xl font-black tracking-tight text-white flex items-center justify-center gap-2 mb-8" aria-label="Kembali ke atas">
-                <div class="w-6 h-6 bg-urban-blueLight rounded flex items-center justify-center text-white text-xs" aria-hidden="true">E</div>
-                ERNI<span class="text-urban-blueLight">.</span>
-            </a>
+            <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 font-sans px-4 sm:px-0">
+                <a href="mailto:erni_uh@janabadra.ac.id?subject=Inisiasi%20Kerja%20Sama%20Akademik%20dan%20Riset" class="btn-gradient px-6 sm:px-10 py-3.5 sm:py-4 font-bold text-xs sm:text-sm uppercase tracking-wider rounded-full flex items-center justify-center gap-3 w-full sm:w-auto hover:scale-105 transition-transform duration-300">
+                    <i class="fa-solid fa-handshake text-base sm:text-lg"></i> Hubungi Untuk Kerja Sama
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fótur (Footer Bawah) -->
+    <footer class="bg-[#0A1A2F] border-t border-white/5 py-8 sm:py-10 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row justify-between items-center gap-5 sm:gap-6">
+            <div class="font-serif text-base sm:text-lg md:text-xl font-bold text-white flex items-center gap-2 sm:gap-3">
+                <div class="w-8 h-8 bg-gradient-to-br from-ocean-sand to-ocean-coral rounded-lg flex items-center justify-center text-ocean-darkest shadow-lg border border-ocean-sand/50 flex-shrink-0">
+                    <span class="font-sans font-black tracking-wider text-[10px]">EUH</span>
+                </div>
+                <span>Erni <span class="text-ocean-sand font-light">Ummi Hasanah</span></span>
+            </div>
             
-            <div class="flex flex-wrap justify-center gap-4 mb-8" aria-label="Footer Social Media Links">
-                <a href="https://id.linkedin.com/in/erni-ummi-hasanah-a2365695" target="_blank" title="LinkedIn" aria-label="LinkedIn" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-                <a href="https://www.instagram.com/erniummihasanah/" target="_blank" title="Instagram" aria-label="Instagram" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-                <a href="https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id" target="_blank" title="Google Scholar" aria-label="Google Scholar" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>
-                <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6023635" target="_blank" title="SINTA" aria-label="SINTA" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></a>
-                <a href="https://garuda.kemdiktisaintek.go.id/author/view/6886879" target="_blank" title="Garuda" aria-label="Garuda" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-solid fa-feather" aria-hidden="true"></i></a>
-                <a href="https://ifory.id/profile/952a54e8c96beebb46516c224e24dab2" target="_blank" title="IFORY" aria-label="IFORY" class="w-10 h-10 rounded bg-white/5 flex items-center justify-center text-urban-gray hover:text-white hover:bg-urban-blueLight transition-all"><i class="fa-solid fa-book-bookmark" aria-hidden="true"></i></a>
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mt-2 sm:mt-4 lg:mt-0">
+                <!-- Jika URL diganti di atas, pastikan ganti di sini juga -->
+                <a href="https://web.facebook.com/erniummi.hasanah" target="_blank" title="Facebook" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/erniummihasanah/" target="_blank" title="Instagram" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/erni-ummi-hasanah-a2365695/" target="_blank" title="LinkedIn" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://ifory.id/profile/952a54e8c96beebb46516c224e24dab2" target="_blank" title="IFORY" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-solid fa-book-bookmark"></i></a>
+                <a href="https://garuda.kemdiktisaintek.go.id/author/view/6886879" target="_blank" title="Garuda" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-solid fa-feather"></i></a>
+                <a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6023635" target="_blank" title="SINTA" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-solid fa-chart-line"></i></a>
+                <a href="https://scholar.google.com/citations?user=fcaVB84AAAAJ&hl=id" target="_blank" title="Google Scholar" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-solid fa-graduation-cap"></i></a>
+                <a href="mailto:erni_uh@janabadra.ac.id?subject=Pesan%20dari%20Website%20Profil" title="Kirim Email" class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-ocean-light hover:bg-ocean-sand hover:text-ocean-darkest hover:border-ocean-sand transition-all text-sm sm:text-base"><i class="fa-solid fa-envelope"></i></a>
             </div>
 
-            <p class="font-sans text-[10px] text-urban-gray font-bold tracking-[0.2em] uppercase">
-                &copy; 2026 PROFIL AKADEMIK DR. ERNI UMMI HASANAH. UNIVERSITAS JANABADRA YOGYAKARTA.
+            <p class="font-sans text-[10px] sm:text-xs text-ocean-light/50 uppercase tracking-widest font-medium mt-3 sm:mt-4 lg:mt-0">
+                &copy; 2026 Universitas Janabadra. Profil Dosen Resmi.
             </p>
         </div>
     </footer>
 
-    <!-- INTERACTIVE SCRIPTS -->
+    <!-- 
+    ======================================================================
+    TUTORIAL: JAVASCRIPT (INTERAKTIVITAS)
+    ======================================================================
+    Tidak perlu mengubah bagian ini kecuali Anda paham logika JavaScript.
+    -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             
-            // --- 1. NAVBAR BLUR EFFECT ON SCROLL ---
+            // --- 1. EFEK NAVBAR SAAT SCROLL ---
             const nav = document.getElementById('navbar');
-            
             window.addEventListener('scroll', () => {
                 if (window.scrollY > 50) {
-                    nav.classList.add('bg-urban-dark/95', 'backdrop-blur-md', 'border-b-white/10', 'shadow-lg', 'py-4');
-                    nav.classList.remove('border-transparent', 'py-5');
+                    nav.classList.add('shadow-lg', 'py-3');
+                    nav.classList.remove('py-4', 'border-white/5');
+                    nav.classList.add('border-white/10');
                 } else {
-                    nav.classList.remove('bg-urban-dark/95', 'backdrop-blur-md', 'border-b-white/10', 'shadow-lg', 'py-4');
-                    nav.classList.add('border-transparent', 'py-5');
+                    nav.classList.remove('shadow-lg', 'py-3', 'border-white/10');
+                    nav.classList.add('py-4', 'border-white/5');
                 }
             });
 
-            // --- 2. SCROLL REVEAL ANIMATION ---
-            const revealElements = document.querySelectorAll('.reveal');
+            // --- 2. MENU MOBILE DENGAN ANIMASI HAMBURGER ---
+            const hamburgerBtn = document.getElementById('hamburger-btn');
+            const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+            const spans = hamburgerBtn.querySelectorAll('span');
+            let isMenuOpen = false;
+
+            function toggleMenu() {
+                isMenuOpen = !isMenuOpen;
+                if (isMenuOpen) {
+                    mobileMenuOverlay.classList.remove('opacity-0', 'pointer-events-none');
+                    mobileMenuOverlay.classList.add('opacity-100', 'pointer-events-auto');
+                    
+                    spans[0].classList.add('rotate-45', 'translate-y-2');
+                    spans[1].classList.add('opacity-0');
+                    spans[2].classList.add('-rotate-45', '-translate-y-2');
+
+                    mobileLinks.forEach(link => {
+                        link.classList.remove('translate-y-8', 'opacity-0');
+                        link.classList.add('translate-y-0', 'opacity-100');
+                    });
+                    
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenuOverlay.classList.add('opacity-0', 'pointer-events-none');
+                    mobileMenuOverlay.classList.remove('opacity-100', 'pointer-events-auto');
+                    
+                    spans[0].classList.remove('rotate-45', 'translate-y-2');
+                    spans[1].classList.remove('opacity-0');
+                    spans[2].classList.remove('-rotate-45', '-translate-y-2');
+
+                    mobileLinks.forEach(link => {
+                        link.classList.add('translate-y-8', 'opacity-0');
+                        link.classList.remove('translate-y-0', 'opacity-100');
+                    });
+                    
+                    document.body.style.overflow = '';
+                }
+            }
+
+            hamburgerBtn.addEventListener('click', toggleMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', toggleMenu);
+            });
             
+            // Perbaikan bug rotasi layar (landscape) saat menu HP terbuka
+            window.addEventListener('resize', () => {
+                if (window.innerWidth >= 1024 && isMenuOpen) {
+                    toggleMenu();
+                }
+            });
+
+            // --- 3. ANIMASI ELEMEN MUNCUL DARI BAWAH (SCROLL REVEAL) ---
+            const revealElements = document.querySelectorAll('.reveal');
             const revealOptions = {
-                threshold: 0.15,
+                threshold: 0.1,
                 rootMargin: "0px 0px -50px 0px"
             };
 
@@ -1043,44 +1118,74 @@
                 });
             }, revealOptions);
 
-            revealElements.forEach(el => {
-                revealOnScroll.observe(el);
+            revealElements.forEach(el => revealOnScroll.observe(el));
+
+            // --- 4. FUNGSI FILTER TOMBOL PROYEK ---
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectItems = document.querySelectorAll('.project-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    projectItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category').includes(filterValue)) {
+                            item.style.display = 'flex';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
             });
 
-            // --- 3. SEND EMAIL FUNCTION (MAILTO) ---
-            window.sendEmail = function(event) {
-                event.preventDefault(); // Mencegah reload halaman
-                
-                // Ambil data dari input form
-                const name = document.getElementById('senderName').value;
-                const email = document.getElementById('senderEmail').value;
-                const subject = document.getElementById('emailSubject').value;
-                const message = document.getElementById('emailMessage').value;
-                
-                // Siapkan tujuan dan format isi email
-                const targetEmail = "erni_uh@janabadra.ac.id";
-                const mailtoSubject = encodeURIComponent(subject);
-                const mailtoBody = encodeURIComponent(`Halo Dr. Erni,\n\nNama: ${name}\nEmail Pengirim: ${email}\n\nPesan:\n${message}`);
-                
-                // Buka aplikasi email bawaan pengguna (Gmail, Outlook, dll)
-                window.location.href = `mailto:${targetEmail}?subject=${mailtoSubject}&body=${mailtoBody}`;
-            };
+            // --- 5. GENERATOR PARTIKEL DEBU EMAS/SALJU (HERO SECTION) ---
+            const snowContainer = document.getElementById('snow-container');
+            const particleCount = 30; // Ubah ini untuk mengurangi/menambah jumlah partikel
 
-            // --- 4. ANIMATED COUNTER SCRIPT (Untuk Section Tenaga Ahli) ---
-            const counters = document.querySelectorAll('.counter');
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('snow-particle');
+                
+                const size = Math.random() * 3 + 1;
+                const left = Math.random() * 100;
+                const duration = Math.random() * 15 + 10;
+                const delay = Math.random() * 10;
+                const opacity = Math.random() * 0.4 + 0.1;
+                
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${left}%`;
+                particle.style.top = `-20px`;
+                particle.style.animationDuration = `${duration}s`;
+                particle.style.animationDelay = `${delay}s`;
+                particle.style.opacity = opacity;
+                
+                const colors = ['#ffffff', '#E5C07B', '#A3D5FF'];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                
+                particle.style.backgroundColor = color;
+                particle.style.boxShadow = `0 0 ${size * 2}px ${color}`;
+                
+                snowContainer.appendChild(particle);
+            }
+
+            // --- 6. ANIMASI ANGKA STATISTIK (COUNT UP) ---
+            const counters = document.querySelectorAll('.stat-counter');
             
             const counterObserver = new IntersectionObserver((entries, observer) => {
                 entries.forEach(entry => {
                     if(entry.isIntersecting) {
                         const target = entry.target;
                         const endValue = parseInt(target.getAttribute('data-target'));
-                        const duration = 2000; // 2 seconds
+                        const duration = 2000;
                         let startTime = null;
 
                         const step = (timestamp) => {
                             if (!startTime) startTime = timestamp;
                             const progress = Math.min((timestamp - startTime) / duration, 1);
-                            // Easing out function for smoother stop
                             const easeProgress = 1 - Math.pow(1 - progress, 4);
                             
                             target.innerText = Math.floor(easeProgress * endValue);
@@ -1092,13 +1197,12 @@
                             }
                         };
                         window.requestAnimationFrame(step);
-                        observer.unobserve(target); // Only animate once
+                        observer.unobserve(target);
                     }
                 });
-            }, { threshold: 0.5 }); // Start when 50% visible
+            }, { threshold: 0.5 });
 
             counters.forEach(counter => counterObserver.observe(counter));
-
         });
     </script>
 </body>
